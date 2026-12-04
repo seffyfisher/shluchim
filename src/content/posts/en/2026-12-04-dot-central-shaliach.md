@@ -1,5 +1,5 @@
 ---
-title: "Every time I close a regular chat, the work stops with it. With dot, that doesn't happen anymore"
+title: "TamagotchiPT"
 emoji: "🐾"
 description: "From Tamagotchi and Clippy to dot, OpenAI's personal assistant that now comes with Plus too: how it differs from chat, from Work and Codex, from automation and from Grok Bot, and how to get started."
 listDescription: "Every time I close a regular chat, the work stops with it. So I tried dot."
@@ -8,7 +8,7 @@ seoDescription: "dot is OpenAI's assistant that keeps working after you close th
 topics: ["everyday-ai", "agent-teamwork"]
 date: 2026-12-04
 socialImage: "/images/posts/2026-12-04-dot-central-shaliach-share-1200.webp"
-coverAlt: "A vinyl-style illustration of a shaliach head in a black baseball cap on a small base, next to a Tamagotchi egg, a paperclip and dot's fuzzy green frog with a black bow tie"
+coverAlt: "A vinyl-style illustration of a shaliach head in a black baseball cap with a small white shell logo on a small base, next to a Tamagotchi egg, a paperclip and dot's fuzzy green frog with a black bow tie"
 draft: false
 lang: en
 translationKey: "2026-12-04-dot-central-shaliach"
@@ -37,7 +37,7 @@ And that brings me to dot, OpenAI's personal assistant.
 When a shaliach gets a name and a role, I treat it like a colleague.
 That's why I gave my shluchim [profile pictures that move](<https://shluchim.shinlamed.com/en/posts/2026-10-09-my-shluchim-got-moving-profile-pictures/>).
 
-![A vinyl-style illustration of a shaliach head in a black baseball cap on a small base, glancing sideways with a wry look at three small figures on a table: a purple Tamagotchi egg, a paperclip with big eyes, and dot's fuzzy green frog with a black bow tie](/images/posts/2026-12-04-dot-central-shaliach-main-1672.webp)
+![A vinyl-style illustration of a shaliach head in a black baseball cap with a small white shell logo on a small base, glancing sideways with a wry look at three small figures on a table: a purple Tamagotchi egg, a paperclip with big eyes, and dot's fuzzy green frog with a black bow tie](/images/posts/2026-12-04-dot-central-shaliach-main-1672.webp)
 
 ## And then I made a Pet:
 
