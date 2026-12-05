@@ -204,3 +204,29 @@ And for a phone chat, I call Yanush.
 Now it's your turn, I'd love to hear what you asked it first and how the experience was.
 
 And if you're building shluchim too, we have a [WhatsApp group](<https://chat.whatsapp.com/H1FJhw9lUCV8heZMsMjkM7>) (the conversation there is in Hebrew), come introduce yourselves :)
+
+## What to take from this:
+
+1. **Introduce yourself, exactly like you'd onboard a new employee.**
+   Tell it who you are and what matters to you.
+   Just skip the HR paperwork.
+
+2. **Connect it to the tools and systems you work with.**
+   Without connections, it's like a new employee with no computer password.
+   Nice, but all talk.
+
+3. **Give it areas of responsibility, not just one-off tasks.**
+   "Summarize my calendar" is a task.
+   "Make sure I don't miss anything on my calendar" is already a role.
+
+4. **Build work routines and automations with it.**
+   Something you do every week? It can probably do it for you.
+   And it won't even get the Monday morning blues.
+
+5. **Decide what it does on its own, and what waits for your approval.**
+   Preparing a draft, sure.
+   Sending it to your boss, only after you approve.
+
+6. **Give it feedback all the time.**
+   Something's off? Tell it, inside the same task.
+   It doesn't get offended, and it's not waiting for an annual review either.
