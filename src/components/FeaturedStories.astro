@@ -5,24 +5,33 @@ import { postUrl, formatDateShort, readingMinutes, readingLabel, keyOf } from '.
 import { storyImage, previewUrl, previewSrcset } from '../lib/story-images.mjs';
 interface Props { posts: CollectionEntry<'posts'>[]; lang: Lang; start?: { href: string; label: string } }
 const { posts, lang, start } = Astro.props;
-const COPY: Record<Lang, { start: string; guideCta: string; storyCta: string; qMark: string }> = {
-  he: { start: 'כדאי להתחיל כאן', guideCta: 'מה זה גרוקבוט?', storyCta: 'למעשיה המלאה', qMark: '?' },
-  en: { start: 'A good place to start', guideCta: 'What is Grok Bot?', storyCta: 'Read the full story', qMark: '?' },
-  ar: { start: 'نقطة بداية ممتازة', guideCta: 'ما هو Grok Bot؟', storyCta: 'اقرأ الحكاية كاملة', qMark: '؟' },
+const COPY: Record<Lang, { start: string; storyCta: string; qMark: string }> = {
+  he: { start: 'כדאי להתחיל כאן', storyCta: 'למעשיה המלאה', qMark: '?' },
+  en: { start: 'A good place to start', storyCta: 'Read the full story', qMark: '?' },
+  ar: { start: 'نقطة بداية ممتازة', storyCta: 'اقرأ الحكاية كاملة', qMark: '؟' },
 };
 const copy = COPY[lang];
-// In Arabic the Latin name is isolated in <bdi> so the Arabic question mark stays at the end of the RTL line (on the left). The label is one inline <span> so the inline-flex button keeps the space before <bdi>.
-const [ctaBefore, ctaName, ctaAfter] = lang === 'ar' ? ['ما هو ', 'Grok Bot', '؟'] : [copy.guideCta, '', ''];
+// Getting-started guides get a "What is X?" CTA instead of the story CTA, keyed by translationKey.
+// A Latin name in an RTL label is isolated in <bdi> so the question mark stays at the end of the RTL line (on the left). The label is one inline <span> so the inline-flex button keeps the space before <bdi>.
+type Cta = [before: string, name: string, after: string];
+const GUIDE_CTA: Record<string, Record<Lang, Cta>> = {
+  'grok-bot-guide': { he: ['מה זה גרוקבוט?', '', ''], en: ['What is Grok Bot?', '', ''], ar: ['ما هو ', 'Grok Bot', '؟'] },
+  '2026-12-04-dot-central-shaliach': { he: ['מה זה ', 'dot', '?'], en: ['What is dot?', '', ''], ar: ['ما هو ', 'dot', '؟'] },
+};
+// "New here?" belongs to the Grok Bot guide card only.
+const START_GUIDE = 'grok-bot-guide';
 const entries = await Promise.all(posts.map(async (post) => {
-  const guide = keyOf(post) === 'grok-bot-guide';
+  const cta = GUIDE_CTA[keyOf(post)]?.[lang];
+  const guide = !!cta;
+  const startHere = keyOf(post) === START_GUIDE;
   const description = post.data.listDescription ?? post.data.description;
   const qIdx = Math.max(-1, ...[copy.qMark, '?'].map((q) => description.indexOf(q)).filter((i) => i >= 0));
   // The guide's own opening question is its short editorial teaser; the article and metadata stay intact.
   const teaser = guide && !post.data.listDescription && qIdx >= 0 ? description.slice(0, qIdx + 1) : description;
-  return { post, guide, teaser, image: await storyImage(post) };
+  return { post, guide, cta, startHere, teaser, image: await storyImage(post) };
 }));
 // "New here?" sits in the guide card, as its own button right before the guide's CTA. With no guide card it stays under the heading.
-const startInCard = !!start && entries.some((e) => e.guide);
+const startInCard = !!start && entries.some((e) => e.startHere);
 ---
 <section class="featured-section" aria-labelledby="featured-title">
   <header class="featured-heading">
@@ -32,7 +41,7 @@ const startInCard = !!start && entries.some((e) => e.guide);
     {start && !startInCard && <a class="featured-start" href={start.href}>{start.label}</a>}
   </header>
   <ol class="featured-stories" role="list">
-    {entries.map(({ post, guide, teaser, image }) => (
+    {entries.map(({ post, cta, startHere, teaser, image }) => (
       <li class:list={['featured-story', { 'has-image': !!image }]}>
         {image && <span class="featured-art-frame" data-story-art-frame>
           <img class="featured-art" src={previewUrl(image, 768)} srcset={previewSrcset(image, [480, 768, 1120, 1536])} sizes="(min-width: 62.5rem) 35rem, (min-width: 48rem) calc(58.334vw - 1.46rem), calc(100vw - 2.5rem)" width={image.width} height={image.height} alt={image.alt} loading="lazy" decoding="async" fetchpriority="low" />
@@ -41,12 +50,12 @@ const startInCard = !!start && entries.some((e) => e.guide);
           <p class="meta"><time datetime={post.data.date.toISOString().slice(0, 10)}>{formatDateShort(post.data.date, lang)}</time><span>{readingLabel(readingMinutes(post.body, lang), lang)}</span></p>
           <h3><a href={postUrl(post)}>{post.data.title}</a></h3>
           <p class="dek">{teaser}</p>
-          {guide && startInCard && start ? (
+          {startHere && cta && startInCard && start ? (
             <div class="featured-actions">
               <a class="featured-start" href={start.href}>{start.label}</a>
-              <span class="featured-cta" aria-hidden="true"><span>{ctaBefore}{ctaName && <bdi>{ctaName}</bdi>}{ctaAfter}</span></span>
+              <span class="featured-cta" aria-hidden="true"><span>{cta[0]}{cta[1] && <bdi>{cta[1]}</bdi>}{cta[2]}</span></span>
             </div>
-          ) : <span class="featured-cta" aria-hidden="true">{guide ? <span>{ctaBefore}{ctaName && <bdi>{ctaName}</bdi>}{ctaAfter}</span> : copy.storyCta}</span>}
+          ) : <span class="featured-cta" aria-hidden="true">{cta ? <span>{cta[0]}{cta[1] && <bdi>{cta[1]}</bdi>}{cta[2]}</span> : copy.storyCta}</span>}
         </div>
       </li>
     ))}
