@@ -2,7 +2,7 @@
 title: "טמגוצ׳יפיטי"
 emoji: "🐾"
 description: "מטמגוצ׳י ו־Clippy ועד dot, העוזר האישי של OpenAI שמגיע עכשיו גם ל־Plus: במה הוא שונה מצ׳אט, מ־Work ומקודקס, מאוטומציה ומ־Grok Bot, ואיך מתחילים."
-listDescription: "כל פעם שאני סוגר צ׳אט רגיל, העבודה נעצרת איתו. אז ניסיתי dot."
+listDescription: "מה זה dot, איך מתחילים, כמה זה עולה ומה הבקשה הכי שימושית לתת לו?"
 seoTitle: "dot של ChatGPT: מה זה ובמה שונה מ־Work וקודקס"
 seoDescription: "dot הוא עוזר אישי של OpenAI שממשיך לעבוד כשסוגרים את הצ׳אט. ההבדל בינו לבין Pet, Work, קודקס, אוטומציה ו־Grok Bot, ואיך מתחילים ב־Plus."
 topics: ["everyday-ai", "agent-teamwork"]
