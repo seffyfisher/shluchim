@@ -24,13 +24,16 @@ const img = { alt: '', width: size, height: size, loading: 'lazy', decoding: 'as
 <script is:inline>
   // CSS-first exception (Seffy's rule): CSS alone cannot tell which h2 section the reader is in.
   // Scroll-driven animations (view-timeline on each h2) are not in Firefox, can't express "from this h2 until
-  // the next one" because the h2s are siblings inside the markdown, and can't debounce. So this tiny observer
-  // only moves data-on / data-was between frames, after the section has been steady for 600ms (no flicker
-  // on fast scrolls). All visuals (position, crossfade, hop, gaze cycle) stay in CSS.
+  // the next one" because the h2s are siblings inside the markdown, and can't debounce. So this tiny script
+  // only moves data-on / data-was between frames; all visuals (position, crossfade, hop, gaze) stay in CSS.
+  // It re-checks once scrolling has paused for 500ms (no flicker, changes stay rare). A scroll listener, not an
+  // IntersectionObserver: fast flings, smooth scrolling and anchor jumps can carry an h2 across the whole
+  // observed band within one frame, and the observer then never fires (seen in review). The first check waits
+  // for `load`, so it never forces a layout while the page is still painting.
   (() => {
     const b = document.currentScript.previousElementSibling;
     const hs = [...document.querySelectorAll('.prose > h2')];
-    if (!b || !hs.length || !('IntersectionObserver' in window)) return;
+    if (!b || !hs.length) return;
     const map = JSON.parse(b.dataset.sections), intro = b.dataset.intro;
     const frames = new Map([...b.querySelectorAll('.sb-frame')].map((f) => [f.dataset.name, f]));
     let shown = intro, timer = 0;
@@ -49,9 +52,10 @@ const img = { alt: '', width: size, height: size, loading: 'lazy', decoding: 'as
       frames.get(next)?.setAttribute('data-on', '');
       shown = next;
     };
-    const io = new IntersectionObserver(() => { clearTimeout(timer); timer = setTimeout(apply, 600); }, { rootMargin: '0px 0px -60% 0px' });
-    hs.forEach((h) => io.observe(h));
-    apply();
+    const later = () => { clearTimeout(timer); timer = setTimeout(apply, 500); };
+    addEventListener('scroll', later, { passive: true });
+    addEventListener('resize', later, { passive: true });
+    if (document.readyState === 'complete') later(); else addEventListener('load', later, { once: true });
   })();
 </script>
 <style is:inline>
