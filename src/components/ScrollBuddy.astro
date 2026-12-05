@@ -1,0 +1,99 @@
+---
+// Scroll buddy: a decorative frog fixed in the left margin that changes expression per h2 section and,
+// on a slow CSS cycle, glances toward the text and back at the reader. Rendered only for posts with `scrollBuddy`
+// in the frontmatter; its CSS and script are inline, so posts without the flag load nothing.
+import { SCROLL_BUDDIES, SCROLL_BUDDY_SIZE, frameUrl, gazeOf, usedExpressions } from '../data/scroll-buddy.mjs';
+interface Props { kind: keyof typeof SCROLL_BUDDIES }
+const buddy = SCROLL_BUDDIES[Astro.props.kind];
+const size = SCROLL_BUDDY_SIZE;
+const img = { alt: '', width: size, height: size, loading: 'lazy', decoding: 'async', fetchpriority: 'low', draggable: 'false' } as const;
+---
+<div class="scroll-buddy" aria-hidden="true" data-intro={buddy.intro} data-sections={JSON.stringify(buddy.sections)}>
+  {usedExpressions(buddy).map((name) => {
+    const gaze = gazeOf(buddy, name);
+    // Each expression carries its own gaze frames, so the gaze cycle restarts in sync with every new expression.
+    return (
+      <span class="sb-frame" data-name={name} data-on={name === buddy.intro ? '' : undefined}>
+        <img class="sb-expr" src={frameUrl(buddy, name)} {...img} />
+        <img class="sb-right" src={frameUrl(buddy, gaze.right)} {...img} />
+        <img class="sb-reader" src={frameUrl(buddy, gaze.reader)} {...img} />
+      </span>
+    );
+  })}
+</div>
+<script is:inline>
+  // CSS-first exception (Seffy's rule): CSS alone cannot tell which h2 section the reader is in.
+  // Scroll-driven animations (view-timeline on each h2) are not in Firefox, can't express "from this h2 until
+  // the next one" because the h2s are siblings inside the markdown, and can't debounce. So this tiny observer
+  // only moves data-on / data-was between frames, after the section has been steady for 600ms (no flicker
+  // on fast scrolls). All visuals (position, crossfade, hop, gaze cycle) stay in CSS.
+  (() => {
+    const b = document.currentScript.previousElementSibling;
+    const hs = [...document.querySelectorAll('.prose > h2')];
+    if (!b || !hs.length || !('IntersectionObserver' in window)) return;
+    const map = JSON.parse(b.dataset.sections), intro = b.dataset.intro;
+    const frames = new Map([...b.querySelectorAll('.sb-frame')].map((f) => [f.dataset.name, f]));
+    let shown = intro, timer = 0;
+    const pick = () => {
+      const line = innerHeight * 0.4;
+      let i = -1;
+      for (let k = 0; k < hs.length && hs[k].getBoundingClientRect().top < line; k++) i = k;
+      return i < 0 ? intro : map[i % map.length];
+    };
+    const apply = () => {
+      const next = pick();
+      if (next === shown) return;
+      for (const f of frames.values()) f.removeAttribute('data-was');
+      frames.get(shown)?.removeAttribute('data-on');
+      frames.get(shown)?.setAttribute('data-was', '');
+      frames.get(next)?.setAttribute('data-on', '');
+      shown = next;
+    };
+    const io = new IntersectionObserver(() => { clearTimeout(timer); timer = setTimeout(apply, 600); }, { rootMargin: '0px 0px -60% 0px' });
+    hs.forEach((h) => io.observe(h));
+    apply();
+  })();
+</script>
+<style is:inline>
+  /* Mobile and narrow tablets (no free margin beside the text): small, hugging the far left edge, at the bottom.
+     Bottom, because post pages have no sticky header, back-to-top or visible bottom bar, while the top-left
+     corner holds the header buttons when the page starts; on the left, Hebrew and Arabic lines end there
+     (ragged edge), so the frog mostly sits over empty line ends. */
+  .scroll-buddy {
+    --sb-size: 3.5rem;
+    position: fixed; z-index: 3; left: max(2px, env(safe-area-inset-left)); bottom: calc(.5rem + env(safe-area-inset-bottom));
+    width: var(--sb-size); aspect-ratio: 1; pointer-events: none; user-select: none; contain: layout;
+    translate: -25% 0; /* peeks in from the edge: about 36px of frog visible, the rest off-screen */
+  }
+  /* Tablet landscape and desktop: centered in the free left margin beside the 46rem page column, sized to it. */
+  @media (min-width: 62rem) {
+    .scroll-buddy {
+      --sb-gut: calc((100% - var(--page, 46rem)) / 2);
+      --sb-size: clamp(5rem, calc(var(--sb-gut) - 3rem), 9rem);
+      left: calc((var(--sb-gut) - var(--sb-size)) / 2); bottom: 2rem; translate: none;
+    }
+  }
+  .sb-frame { display: none; position: absolute; inset: 0; }
+  .sb-frame[data-on], .sb-frame[data-was] { display: block; }
+  .sb-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  /* New section: gentle crossfade plus a small hop (the frames carry 10% padding, so nothing clips). */
+  .sb-frame[data-on] { animation: sb-in .5s cubic-bezier(.3, 1.4, .5, 1) both; }
+  .sb-frame[data-was] { animation: sb-out .35s ease-out forwards; }
+  /* Gaze, on a calm 20s cycle per expression: the expression for 11s, a glance right toward the text (~2s),
+     then back at the reader (~2s), then the expression again. */
+  .sb-right, .sb-reader { opacity: 0; }
+  .sb-frame[data-on] .sb-expr { animation: sb-g-expr 20s ease-in-out infinite; }
+  .sb-frame[data-on] .sb-right { animation: sb-g-right 20s ease-in-out infinite; }
+  .sb-frame[data-on] .sb-reader { animation: sb-g-reader 20s ease-in-out infinite; }
+  @keyframes sb-in { 0% { opacity: 0; translate: 0 0; } 45% { opacity: 1; translate: 0 -10%; } 100% { opacity: 1; translate: 0 0; } }
+  @keyframes sb-out { to { opacity: 0; } }
+  @keyframes sb-g-expr { 0%, 55% { opacity: 1; } 58%, 82% { opacity: 0; } 85%, 100% { opacity: 1; } }
+  @keyframes sb-g-right { 0%, 55% { opacity: 0; } 58%, 67% { opacity: 1; } 70%, 100% { opacity: 0; } }
+  @keyframes sb-g-reader { 0%, 67% { opacity: 0; } 70%, 82% { opacity: 1; } 85%, 100% { opacity: 0; } }
+  /* Reduced motion: instant swap, no hop, no crossfade, no gaze cycle (gaze frames are never even loaded). */
+  @media (prefers-reduced-motion: reduce) {
+    .sb-frame[data-on], .sb-frame[data-on] .sb-expr { animation: none; }
+    .sb-frame[data-was], .sb-right, .sb-reader { display: none; }
+  }
+  @media print { .scroll-buddy { display: none; } }
+</style>

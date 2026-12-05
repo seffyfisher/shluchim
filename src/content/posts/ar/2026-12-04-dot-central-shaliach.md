@@ -11,6 +11,7 @@ socialImage: "/images/posts/2026-12-04-dot-central-shaliach-share-1200.webp"
 coverAlt: "رسم بأسلوب الفينيل لرأس shaliach على قاعدة صغيرة، يعتمر قبعة بيسبول سوداء عليها شعار أبيض صغير على شكل صدفة، إلى جانب بيضة تاماغوتشي ومشبك ورق وضفدع dot الأخضر المكسوّ بالوبر بربطة عنق سوداء."
 draft: false
 featured: true
+scrollBuddy: dot
 lang: ar
 translationKey: "2026-12-04-dot-central-shaliach"
 ---
