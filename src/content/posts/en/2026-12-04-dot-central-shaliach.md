@@ -64,7 +64,7 @@ It has its own computer and browser in the cloud (like Grok Bot and other tools)
 
 On its activity screen (Activity) you can see what it's doing right now, what it finished, and what's scheduled.
 
-![Screenshot of the Activity screen in dot: a list of today's tasks, two of them visible and marked Completed, a research task on video game numbers and a draft post about dots, with the rest blurred](/images/posts/2026-12-04-dot-central-shaliach-activity-355.webp)
+![Screenshot of the Activity screen in dot: a list of today's tasks, two of them visible and marked Completed, a research task on video game numbers and a draft post about dots, with the rest blurred](/images/posts/2026-12-04-dot-central-shaliach-activity-unblurred.webp)
 
 ## Where the difference from Work or Codex really shows:
 
