@@ -59,22 +59,21 @@ const img = { alt: '', width: size, height: size, loading: 'lazy', decoding: 'as
   })();
 </script>
 <style is:inline>
-  /* Mobile and narrow tablets (no free margin beside the text): small, hugging the far left edge, at the bottom.
+  /* Mobile and narrow tablets (no free margin beside the text): small and fully visible near the left edge, at the bottom, above the safe area.
      Bottom, because post pages have no sticky header, back-to-top or visible bottom bar, while the top-left
      corner holds the header buttons when the page starts; on the left, Hebrew and Arabic lines end there
      (ragged edge), so the frog mostly sits over empty line ends. */
   .scroll-buddy {
     --sb-size: 3.5rem;
-    position: fixed; z-index: 3; left: max(2px, env(safe-area-inset-left)); bottom: calc(.5rem + env(safe-area-inset-bottom));
+    position: fixed; z-index: 3; left: calc(.375rem + env(safe-area-inset-left)); bottom: calc(.75rem + env(safe-area-inset-bottom));
     width: var(--sb-size); aspect-ratio: 1; pointer-events: none; user-select: none; contain: layout;
-    translate: -25% 0; /* peeks in from the edge: about 36px of frog visible, the rest off-screen */
   }
   /* Tablet landscape and desktop: centered in the free left margin beside the 46rem page column, sized to it. */
   @media (min-width: 62rem) {
     .scroll-buddy {
       --sb-gut: calc((100% - var(--page, 46rem)) / 2);
       --sb-size: clamp(5rem, calc(var(--sb-gut) - 3rem), 9rem);
-      left: calc((var(--sb-gut) - var(--sb-size)) / 2); bottom: 2rem; translate: none;
+      left: calc((var(--sb-gut) - var(--sb-size)) / 2); bottom: 2rem;
     }
   }
   .sb-frame { display: none; position: absolute; inset: 0; }
