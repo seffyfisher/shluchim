@@ -13,7 +13,7 @@ export const SCROLL_BUDDIES = {
   dot: {
     dir: '/images/scroll-buddy/dot/',
     // Names describe what the eyes do: the frog has no hands. Closed eyes: blink (02), joy (07), cheer (12);
-    // they are never back to back in `sections` and never used for the gaze.
+    // they are never back to back in `sections`.
     // name -> source PNG. Optional dy: pixels (in the 1024px source) to move the frog down, so it doesn't jump in place.
     frames: {
       curious: { src: 'frog-01-curious.png' },
@@ -29,10 +29,49 @@ export const SCROLL_BUDDIES = {
       'look-right-strong': { src: 'frog-11-point-right.png' },
       cheer: { src: 'frog-12-cheer.png' },
     },
-    // Slow CSS gaze cycle layered on every expression: a glance right toward the text, then back at the reader.
-    // Per-expression overrides go in gazeFor, e.g. gazeFor: { thinking: { reader: 'look-reader', right: 'look-right-strong' } }.
-    gaze: { reader: 'look-reader', right: 'look-right' },
-    gazeFor: {},
+    // Closed-eye frames: blink (02), joy (07), cheer (12). They may only appear for a moment (a blink) or between
+    // open-eye frames, never back to back, because two closed frames in a row look stuck. src/lib/scroll-buddy.test.mjs enforces it.
+    closed: ['blink', 'joy', 'cheer'],
+    // The frog's job: keep the reader reading. Every state is listed here by frame name, so a new frame
+    // (see the "missing frames" list in the PR) only needs a webp in public/images/scroll-buddy/dot/, an entry in
+    // `frames` above and a name swapped into one of these lists. The CSS is generated from this block (src/lib/scroll-buddy-motion.mjs).
+    // The text column is always to the frog's right (it sits in the left margin, also in RTL), so "toward the text" = looking right.
+    motion: {
+      stepPx: 40, //          scrolling down: change frame every 40px ...
+      stepMinMs: 90, //       ... but never faster than every 90ms (a fling would just flicker)
+      turnPx: 24, //          scrolling the other way for 24px counts as a real change of direction (ignores jitter)
+      stopMs: 220, //         no scroll for 220ms = the reader stopped
+      anchorPollMs: 250, //   while scrolling, re-check which section the reader is in at most this often
+      awayMs: 4000, //        sad face after coming back to the tab, then the pleading phase
+      // Scrolling down: curious eyes cycling over the text and a little down (the CSS leans the body toward the text and bobs it).
+      scroll: ['look-right', 'curious', 'look-right-strong', 'curious'],
+      // Scrolling up, or back from another tab: a sad look (the CSS droops the body).
+      sad: ['thinking'],
+      // The moment the reader scrolls down again: a wink, then joy, then back to the scroll frames.
+      react: [{ frame: 'wink', ms: 160, pose: 'none' }, { frame: 'joy', ms: 440, pose: 'none' }],
+      // The takeaways section (the 'cheer' anchor): wild joy, bouncing. Starts and ends on open eyes.
+      party: {
+        loop: [{ frame: 'surprise', ms: 240 }, { frame: 'cheer', ms: 240 }, { frame: 'surprise', ms: 240 }, { frame: 'joy', ms: 240 }, { frame: 'wink', ms: 240 }],
+        rounds: 7, hopMs: 600,
+      },
+      // The guilt ladder once the reader stops, in time order. 'anchor' = the current section's expression.
+      // Each phase starts `at` ms after the stop; the loop repeats until the reader moves.
+      // Poses (CSS): none, lean (toward the text), droop (sad), beg (leaning in, pleading).
+      ladder: [
+        { name: 'settle', at: 0, loop: [{ frame: 'anchor', ms: 1200, pose: 'none' }] },
+        // A few seconds: look straight at the reader, blink, glance at the text ("come on"), back to the section's face.
+        { name: 'look', at: 1200, loop: [
+          { frame: 'look-reader', ms: 1800, pose: 'none' }, { frame: 'blink', ms: 140, pose: 'none' }, { frame: 'look-reader', ms: 800, pose: 'none' },
+          { frame: 'look-right', ms: 1000, pose: 'lean' }, { frame: 'look-right-strong', ms: 700, pose: 'lean' },
+          { frame: 'look-reader', ms: 1500, pose: 'none' }, { frame: 'anchor', ms: 1000, pose: 'none' },
+        ] },
+        // Stopped for ~9s or more: pleading, then disappointed.
+        { name: 'plead', at: 9000, loop: [
+          { frame: 'look-reader', ms: 1400, pose: 'beg' }, { frame: 'thinking', ms: 1500, pose: 'droop' }, { frame: 'look-reader', ms: 1100, pose: 'beg' },
+          { frame: 'blink', ms: 160, pose: 'beg' }, { frame: 'look-reader', ms: 1200, pose: 'beg' }, { frame: 'suspicious', ms: 1500, pose: 'droop' },
+        ] },
+      ],
+    },
     // Shown before the reader reaches the first h2.
     intro: 'wink',
     // One entry per h2, in order (frames 01-08, plus 11 and 12 as accents). Past the end, the list cycles.
@@ -57,9 +96,6 @@ export const SCROLL_BUDDY_KEYS = /** @type {[string, ...string[]]} */ (Object.ke
 
 /** Public URL of one frame. */
 export const frameUrl = (buddy, name) => `${buddy.dir}${name}.webp`;
-
-/** Gaze frames for an expression (override or the buddy default). */
-export const gazeOf = (buddy, name) => buddy.gazeFor[name] ?? buddy.gaze;
 
 /** Expressions actually used (intro + sections), deduplicated, in first-use order. */
 export const usedExpressions = (buddy) => [...new Set([buddy.intro, ...buddy.sections])];
