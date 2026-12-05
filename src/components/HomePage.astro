@@ -122,7 +122,7 @@ const start = startPost ? { href: postUrl(startPost), label: START_LABEL[lang] }
         : <p class="empty">الترجمة العربية للحكايات في الطريق.<br />وحتى ذلك الحين، يمكنك قراءة الحكايات <a href={lurl('he')} hreflang="he" lang="he">بالعبرية</a> أو <a href={lurl('en')} hreflang="en" lang="en">بالإنجليزية</a>.</p>
   ) : (
     <div id="stories" class="home-stories">
-      {/* Homepage order: the newest story first (same card as the list), then the featured block, then the rest newest-first. */}
+      {/* Homepage order: the newest non-featured story first (same card as the list), then the featured block, then the rest newest-first. */}
       {latest && <section class="latest-story" aria-labelledby="latest-title">
         <h2 class="list-label" id="latest-title">{copy.latestLabel}</h2>
         <StoryList posts={[latest]} lang={lang} illustrated />

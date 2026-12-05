@@ -15,13 +15,37 @@ test('newest post comes first, then featured, then history, newest-first inside 
   assert.deepEqual(order(split), ['new', 'middle', 'old', 'recent', 'oldest']);
 });
 
-test('a featured newest post shows only in the latest slot, never again in featured', () => {
-  const posts = [post('he', 'new', true), post('he', 'middle', true), post('he', 'old')];
+test('a featured newest post goes to featured, and latest is the newest non-featured post', () => {
+  const posts = [post('he', 'new', true), post('he', 'middle', true), post('he', 'recent'), post('he', 'old')];
   const split = splitFeaturedPosts(posts, posts, 'he');
-  assert.equal(split.latest.data.translationKey, 'new');
-  assert.deepEqual(keys(split.featured), ['middle']);
+  assert.equal(split.latest.data.translationKey, 'recent');
+  assert.deepEqual(keys(split.featured), ['new', 'middle']);
   assert.deepEqual(keys(split.history), ['old']);
   assert.equal(new Set(order(split)).size, posts.length);
+});
+
+test('the start-here guide leads the featured block, newer featured posts follow it', () => {
+  const posts = [post('he', 'dot', true), post('he', 'plain'), post('he', 'other', true), post('he', 'grok-bot-guide', true), post('he', 'old')];
+  const split = splitFeaturedPosts(posts, posts, 'he');
+  assert.equal(split.latest.data.translationKey, 'plain');
+  assert.deepEqual(keys(split.featured), ['grok-bot-guide', 'dot', 'other']);
+  assert.deepEqual(keys(split.history), ['old']);
+});
+
+test('the same rule applies to a translation through its Hebrew pair', () => {
+  const he = [post('he', 'dot', true), post('he', 'plain'), post('he', 'grok-bot-guide', true)];
+  const ar = [post('ar', 'dot'), post('ar', 'plain'), post('ar', 'grok-bot-guide')];
+  const split = splitFeaturedPosts(ar, he, 'ar');
+  assert.equal(split.latest.data.translationKey, 'plain');
+  assert.deepEqual(keys(split.featured), ['grok-bot-guide', 'dot']);
+  assert.deepEqual(split.history, []);
+});
+
+test('when every post is featured there is no latest post', () => {
+  const posts = [post('he', 'a', true), post('he', 'b', true)];
+  const split = splitFeaturedPosts(posts, posts, 'he');
+  assert.equal(split.latest, null);
+  assert.deepEqual(keys(split.featured), ['a', 'b']);
 });
 
 test('Hebrew controls a paired English post in both directions', () => {

@@ -1,18 +1,24 @@
 // The homepage alone reorders posts. getPosts() remains chronological for feeds and topic pages.
 const keyOf = (post) => post.data.translationKey ?? post.id.replace(/^(he|en|ar)\//, '');
 
-// Homepage order: the single newest post, then the featured posts, then the rest of the history.
-// The newest post appears only once, in the latest slot, even when it is also featured.
-export function splitFeaturedPosts(posts, hebrewPosts, lang) {
+// The start-here guide (Grok Bot) always leads the featured block; the other featured posts follow newest-first.
+export const FEATURED_FIRST = 'grok-bot-guide';
+
+// Homepage order: the newest non-featured post, then the featured posts, then the rest of the history.
+// A featured post never takes the latest slot, so every post appears exactly once.
+export function splitFeaturedPosts(posts, hebrewPosts, lang, first = FEATURED_FIRST) {
   const hebrewByKey = new Map(hebrewPosts.map((post) => [keyOf(post), post]));
-  // getPosts() already sorts newest first, so the latest post is the first one.
-  const [latest = null, ...rest] = posts;
+  let latest = null;
   const featured = [];
   const history = [];
-  for (const post of rest) {
+  // getPosts() already sorts newest first, so the first non-featured post is the latest one.
+  for (const post of posts) {
     const source = lang !== 'he' ? hebrewByKey.get(keyOf(post)) ?? post : post;
-    (source.data.featured === true ? featured : history).push(post);
+    if (source.data.featured === true) featured.push(post);
+    else if (latest === null) latest = post;
+    else history.push(post);
   }
-  // Partitioning preserves the newest-first order in both groups.
-  return { latest, featured, history };
+  // Partitioning preserves the newest-first order; only the start-here guide moves to the front.
+  const lead = featured.filter((post) => keyOf(post) === first);
+  return { latest, featured: [...lead, ...featured.filter((post) => keyOf(post) !== first)], history };
 }
