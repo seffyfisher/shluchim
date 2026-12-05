@@ -85,7 +85,7 @@ export const SCROLL_BUDDIES = {
       he: {
         text: 'רוצים לדבר על שלוחים עם עוד אנשים? בואו לקבוצת הווטסאפ שלנו',
         cta: 'לקבוצה',
-        ctaLabel: 'לקבוצת הווטסאפ של שלוחים, נפתח בטאב חדש',
+        ctaLabel: 'לקבוצה של שלוחים בווטסאפ, נפתח בטאב חדש', // starts with the visible label (WCAG 2.5.3, voice control)
         href: 'https://chat.whatsapp.com/H1FJhw9lUCV8heZMsMjkM7',
         open: 'הצפרדע: הזמנה לקבוצת הווטסאפ שלנו',
         close: 'סגירה',

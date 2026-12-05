@@ -191,7 +191,7 @@ const cfg = {
     if (document.readyState === 'complete') init(); else addEventListener('load', init, { once: true });
   }
 </script>
-<style is:inline set:html={motionCss(buddy)}></style>
+<style is:inline set:html={motionCss(buddy, { bubble: !!bubble })}></style>
 <style is:inline>
   /* Mobile and narrow tablets (no free margin beside the text): small and fully visible near the left edge, at the bottom, above the safe area.
      Bottom, because post pages have no sticky header, back-to-top or visible bottom bar, while the top-left
@@ -234,6 +234,10 @@ const cfg = {
     .sb-anchors { opacity: 1 !important; animation: none !important; }
     .sb-body, .sb-main { animation: none !important; translate: none !important; rotate: none !important; scale: none !important; transition: none !important; }
   }
+  @media print { .scroll-buddy { display: none; } }
+</style>
+{bubble && (
+<style is:inline>
   /* Tappable frog (Hebrew only): a transparent button over the frog's body. The rest of the buddy box stays
      pointer-events: none, so the text around it stays clickable. */
   .sb-tap {
@@ -281,5 +285,8 @@ const cfg = {
     .sb-bubble:popover-open { animation: sb-bubble-in 220ms cubic-bezier(.2, .9, .3, 1.25); }
   }
   @keyframes sb-bubble-in { from { opacity: 0; scale: .6; translate: 0 .5rem; } }
-  @media print { .scroll-buddy, .sb-bubble { display: none !important; } }
+  /* Browsers without the Popover API would show the bubble as a plain, always-visible box: no button, no bubble there. */
+  @supports not selector(:popover-open) { .sb-tap, .sb-bubble { display: none !important; } }
+  @media print { .sb-bubble { display: none !important; } }
 </style>
+)}

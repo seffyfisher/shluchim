@@ -87,7 +87,7 @@ function poseFrames(loop) {
 }
 
 /** All frame-dependent CSS for a buddy: which frame shows in which state, and the timed loops. Pure string in, string out. */
-export function motionCss(buddy) {
+export function motionCss(buddy, { bubble = true } = {}) {
   const m = buddy.motion, R = '.scroll-buddy', css = [];
   m.scroll.forEach((f, i) => css.push(`${R}[data-mode="scroll"][data-s="${i}"] .sb-stack [data-n="${f}"]{opacity:1}`));
   m.sad.forEach((f) => css.push(`${R}[data-mode="sad"] .sb-stack [data-n="${f}"]{opacity:1}`));
@@ -119,7 +119,7 @@ export function motionCss(buddy) {
   timed('party', '.sb-party', m.party.loop, m.party.rounds, m.party.hopMs, 'sb-hop');
   // Bubble open (data-mode="bubble"): the still expression until the frames are loaded (data-live), then the happy loop.
   // No other generated rule matches this mode, so the ladder, scroll and sad states are all off while it is open.
-  if (m.bubble) {
+  if (bubble && m.bubble) {
     const B = `${R}[data-mode="bubble"]`, loop = m.bubble.loop, T = loopMs(loop);
     css.push(`${B} .sb-anchors{opacity:1}${B} .sb-a{display:none}${B} .sb-a[data-n="${m.bubble.still}"]{display:block}`);
     css.push(`${B}[data-live] .sb-anchors{opacity:0}${B}[data-live] .sb-happy{visibility:visible}`);

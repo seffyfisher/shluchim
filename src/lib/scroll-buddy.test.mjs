@@ -172,6 +172,7 @@ test('speech bubble: Hebrew only, WhatsApp group link, final copy without guille
   assert.equal(he.text, 'רוצים לדבר על שלוחים עם עוד אנשים? בואו לקבוצת הווטסאפ שלנו');
   assert.equal(he.cta, 'לקבוצה');
   assert.match(he.ctaLabel, /טאב חדש/);
+  assert.ok(he.ctaLabel.startsWith(he.cta), 'the accessible name starts with the visible label');
   for (const k of ['text', 'cta', 'ctaLabel', 'open', 'close']) assert.ok(he[k] && !/[\u00ab\u00bb\u2014]/.test(he[k]), k);
   assert.equal(bubbleFor(dot, 'en'), null);
   assert.equal(bubbleFor(dot, 'ar'), null);
@@ -184,6 +185,7 @@ test('bubble faces: the still face is a loaded expression, the loop starts and e
   assert.ok(!isClosed(dot, b.loop[0].frame) && !isClosed(dot, b.loop.at(-1).frame));
   for (const seg of b.loop) if (isClosed(dot, seg.frame)) assert.ok(seg.ms <= 250, `${seg.frame} held ${seg.ms}ms`);
   const css = motionCss(dot);
+  assert.doesNotMatch(motionCss(dot, { bubble: false }), /data-mode="bubble"/);
   assert.match(css, /\[data-mode="bubble"\] \.sb-a\[data-n="wink"\]\{display:block\}/);
   assert.ok(css.includes(`[data-mode="bubble"][data-live] .sb-happy [data-n="look-reader"]{animation:sb-bubble-look-reader ${loopMs(b.loop)}ms step-end infinite}`));
 });
