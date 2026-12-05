@@ -47,7 +47,8 @@ export const SCROLL_BUDDIES = {
       'curious', //           8  What you need
       'wink', //              9  How do you get started?
       'eye-roll', //         10  And if something doesn't work
-      'cheer', //            11  dot vs Grok Bot, in short (accent near the end, eyes closed)
+      'thinking', //         11  dot vs Grok Bot, in short (weighing the two)
+      'cheer', //            12  What to take from here (accent at the end, eyes closed)
     ],
   },
 };
