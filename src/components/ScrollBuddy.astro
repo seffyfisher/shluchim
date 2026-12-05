@@ -1,63 +1,155 @@
 ---
-// Scroll buddy: a decorative frog fixed in the left margin that changes expression per h2 section and,
-// on a slow CSS cycle, glances toward the text and back at the reader. Rendered only for posts with `scrollBuddy`
-// in the frontmatter; its CSS and script are inline, so posts without the flag load nothing.
-import { SCROLL_BUDDIES, SCROLL_BUDDY_SIZE, frameUrl, gazeOf, usedExpressions } from '../data/scroll-buddy.mjs';
+// Scroll buddy: a decorative frog fixed in the left margin whose only job is to keep the reader reading.
+// Scrolling down: curious eyes over the text, bobbing. Stopped: it looks at the reader, glances at the text, then
+// pleads. Scrolling up or back from another tab: sad. Scrolling down again: a burst of joy. Takeaways: wild joy.
+// Rendered only for posts with `scrollBuddy` in the frontmatter; its CSS and script are inline or bundled with
+// the page, so posts without the flag load nothing. Frame names and timings: src/data/scroll-buddy.mjs.
+import { SCROLL_BUDDIES, SCROLL_BUDDY_SIZE, frameUrl, usedExpressions } from '../data/scroll-buddy.mjs';
+import { motionCss, layerFrames } from '../lib/scroll-buddy-motion.mjs';
 interface Props { kind: keyof typeof SCROLL_BUDDIES }
 const buddy = SCROLL_BUDDIES[Astro.props.kind];
+const m = buddy.motion;
 const size = SCROLL_BUDDY_SIZE;
-const img = { alt: '', width: size, height: size, loading: 'lazy', decoding: 'async', fetchpriority: 'low', draggable: 'false' } as const;
+const img = { alt: '', width: size, height: size, decoding: 'async', draggable: 'false' } as const;
+// Section expressions load lazily and only when shown. Every other frame has no src until the script
+// promotes it after `load` (and never under reduced motion), so the page itself pays for one image.
+const stacked = (name: string) => ({ ...img, 'data-n': name, 'data-src': frameUrl(buddy, name), class: 'sb-i' });
+const cfg = {
+  sections: buddy.sections, intro: buddy.intro, count: m.scroll.length,
+  stepPx: m.stepPx, stepMinMs: m.stepMinMs, turnPx: m.turnPx, stopMs: m.stopMs, anchorPollMs: m.anchorPollMs, awayMs: m.awayMs,
+  reactMs: m.react.reduce((t, x) => t + x.ms, 0),
+  partyMs: m.party.loop.reduce((t, x) => t + x.ms, 0) * m.party.rounds,
+  ladder: m.ladder.map((p) => ({ name: p.name, at: p.at })),
+};
 ---
-<div class="scroll-buddy" aria-hidden="true" data-intro={buddy.intro} data-sections={JSON.stringify(buddy.sections)}>
-  {usedExpressions(buddy).map((name) => {
-    const gaze = gazeOf(buddy, name);
-    // Each expression carries its own gaze frames, so the gaze cycle restarts in sync with every new expression.
-    return (
-      <span class="sb-frame" data-name={name} data-on={name === buddy.intro ? '' : undefined}>
-        <img class="sb-expr" src={frameUrl(buddy, name)} {...img} />
-        <img class="sb-right" src={frameUrl(buddy, gaze.right)} {...img} />
-        <img class="sb-reader" src={frameUrl(buddy, gaze.reader)} {...img} />
-      </span>
-    );
-  })}
+<div class="scroll-buddy" aria-hidden="true" data-mode="rest" data-phase={m.ladder[0].name} data-s="0" data-cfg={JSON.stringify(cfg)}>
+  <div class="sb-body">
+    <div class="sb-main">
+      <div class="sb-anchors">
+        {usedExpressions(buddy).map((name) => (
+          <img {...img} class="sb-a" data-n={name} src={frameUrl(buddy, name)} loading="lazy" fetchpriority="low" data-on={name === buddy.intro ? '' : undefined} />
+        ))}
+      </div>
+      <div class="sb-stack">{layerFrames(buddy).map((name) => <img {...stacked(name)} />)}</div>
+    </div>
+    <div class="sb-react">{m.react.map((x) => <img {...stacked(x.frame)} />)}</div>
+    <div class="sb-party">{[...new Set(m.party.loop.map((x) => x.frame))].map((name) => <img {...stacked(name)} />)}</div>
+  </div>
 </div>
-<script is:inline>
-  // CSS-first exception (Seffy's rule): CSS alone cannot tell which h2 section the reader is in.
-  // Scroll-driven animations (view-timeline on each h2) are not in Firefox, can't express "from this h2 until
-  // the next one" because the h2s are siblings inside the markdown, and can't debounce. So this tiny script
-  // only moves data-on / data-was between frames; all visuals (position, crossfade, hop, gaze) stay in CSS.
-  // It re-checks once scrolling has paused for 500ms (no flicker, changes stay rare). A scroll listener, not an
-  // IntersectionObserver: fast flings, smooth scrolling and anchor jumps can carry an h2 across the whole
-  // observed band within one frame, and the observer then never fires (seen in review). The first check waits
-  // for `load`, so it never forces a layout while the page is still painting.
-  (() => {
-    const b = document.currentScript.previousElementSibling;
-    const hs = [...document.querySelectorAll('.prose > h2')];
-    if (!b || !hs.length) return;
-    const map = JSON.parse(b.dataset.sections), intro = b.dataset.intro;
-    const frames = new Map([...b.querySelectorAll('.sb-frame')].map((f) => [f.dataset.name, f]));
-    let shown = intro, timer = 0;
+<script>
+  // CSS-first exception (Seffy's rule): CSS cannot know which h2 section the reader is in, which way they are
+  // scrolling, or how long they have stopped. This script only sets data attributes (mode, phase, s, party, react)
+  // on the frog; every frame, pose and timing is CSS generated from the manifest. No timers while the tab is hidden.
+  import { initialMotion, onScroll, onStop } from '../lib/scroll-buddy-motion.mjs';
+  const b = document.querySelector<HTMLElement>('.scroll-buddy');
+  const hs = [...document.querySelectorAll('.prose > h2')];
+  if (b && hs.length) {
+    const cfg = JSON.parse(b.dataset.cfg!), map: string[] = cfg.sections;
+    const anchors = new Map([...b.querySelectorAll<HTMLElement>('.sb-a')].map((i) => [i.dataset.n!, i]));
+    const mq = matchMedia('(prefers-reduced-motion: reduce)');
+    let ms = initialMotion(), anchor = cfg.intro, lastY = scrollY, raf = 0, lastPick = 0, reactUntil = 0, ready = false, away = false, live = false, promoted = false;
+    let stopT = 0, reactT = 0, partyT = 0, phaseT: number[] = [];
     const pick = () => {
+      // A handful of rect reads at most every anchorPollMs (layout is clean while scrolling, so no forced reflow).
       const line = innerHeight * 0.4;
       let i = -1;
       for (let k = 0; k < hs.length && hs[k].getBoundingClientRect().top < line; k++) i = k;
-      return i < 0 ? intro : map[i % map.length];
+      return i < 0 ? cfg.intro : map[i % map.length];
     };
-    const apply = () => {
-      const next = pick();
-      if (next === shown) return;
-      for (const f of frames.values()) f.removeAttribute('data-was');
-      frames.get(shown)?.removeAttribute('data-on');
-      frames.get(shown)?.setAttribute('data-was', '');
-      frames.get(next)?.setAttribute('data-on', '');
-      shown = next;
+    // Restart a CSS animation that is driven by an attribute: attribute on now, off once it has surely finished.
+    const burst = (attr: string, ms: number, slot: 'react' | 'party') => {
+      b.setAttribute(`data-${attr}`, '');
+      clearTimeout(slot === 'react' ? reactT : partyT);
+      const t = setTimeout(() => b.removeAttribute(`data-${attr}`), ms + 120);
+      if (slot === 'react') reactT = t as unknown as number; else partyT = t as unknown as number;
     };
-    const later = () => { clearTimeout(timer); timer = setTimeout(apply, 500); };
-    addEventListener('scroll', later, { passive: true });
-    addEventListener('resize', later, { passive: true });
-    if (document.readyState === 'complete') later(); else addEventListener('load', later, { once: true });
-  })();
+    const party = () => { if (!b.hasAttribute('data-party')) burst('party', cfg.partyMs, 'party'); };
+    const setAnchor = (next: string) => {
+      if (next === anchor) return;
+      anchors.get(anchor)?.removeAttribute('data-on');
+      anchors.get(next)?.setAttribute('data-on', '');
+      anchor = next;
+      if (next === 'cheer' && !mq.matches) party(); else if (next !== 'cheer') b.removeAttribute('data-party');
+    };
+    const clearPhases = () => { phaseT.forEach(clearTimeout); phaseT = []; };
+    // The guilt ladder: set the phase now, the later phases after their offsets. CSS animates each phase.
+    const startRest = (from = 0) => {
+      clearPhases();
+      b.dataset.mode = 'rest';
+      cfg.ladder.slice(from).forEach((p: { name: string; at: number }, k: number) => {
+        const wait = p.at - cfg.ladder[from].at;
+        if (k === 0) b.dataset.phase = p.name; else phaseT.push(setTimeout(() => { b.dataset.phase = p.name; }, wait) as unknown as number);
+      });
+    };
+    const stop = () => {
+      if (mq.matches || !live) { setAnchor(pick()); return; }
+      const wait = reactUntil - performance.now();
+      if (wait > 0) { stopT = setTimeout(stop, wait + 20) as unknown as number; return; } // let the joy reaction finish first
+      ms = onStop(ms);
+      setAnchor(pick());
+      startRest(0);
+    };
+    const frame = (now: number) => {
+      raf = 0;
+      const y = scrollY, dy = y - lastY;
+      lastY = y;
+      if (!dy || mq.matches) return;
+      if (!live) { promote(); return; } // frames not loaded yet: keep showing the section expression
+      const r = onScroll(ms, dy, now, cfg);
+      ms = r.state;
+      if (r.change === 'down') {
+        clearPhases();
+        b.dataset.mode = 'scroll';
+        if (anchor === 'cheer') party();
+        else { burst('react', cfg.reactMs, 'react'); reactUntil = now + cfg.reactMs; }
+      } else if (r.change === 'up') { clearPhases(); b.dataset.mode = 'sad'; }
+      if (r.stepped) b.dataset.s = String(ms.idx);
+      if (now - lastPick > cfg.anchorPollMs) { lastPick = now; setAnchor(pick()); }
+    };
+    const onScrollEvent = () => {
+      if (!ready) return;
+      clearTimeout(stopT);
+      stopT = setTimeout(stop, mq.matches ? 500 : cfg.stopMs) as unknown as number;
+      if (!mq.matches && !raf) raf = requestAnimationFrame(frame);
+    };
+    // Load the other frames once (after `load`, or at the first scroll), and only switch the motion on when all of them
+    // have arrived, so the frog never blinks out because a frame is still downloading.
+    function promote() {
+      if (promoted || mq.matches) return;
+      promoted = true;
+      const imgs = [...b.querySelectorAll<HTMLImageElement>('img[data-src]')];
+      let left = imgs.length;
+      for (const i of imgs) {
+        i.addEventListener('load', () => { if (--left === 0) { live = true; if (b.dataset.mode === 'rest') startRest(0); } }, { once: true });
+        i.fetchPriority = 'low'; i.src = i.dataset.src!; i.removeAttribute('data-src');
+      }
+    }
+    addEventListener('scroll', onScrollEvent, { passive: true });
+    addEventListener('resize', onScrollEvent, { passive: true });
+    mq.addEventListener('change', () => { promote(); if (mq.matches) b.removeAttribute('data-party'); });
+    document.addEventListener('visibilitychange', () => {
+      if (!ready || !live || mq.matches) return;
+      if (document.hidden) {
+        clearTimeout(stopT); clearTimeout(reactT); clearTimeout(partyT); clearPhases();
+        b.removeAttribute('data-react'); b.removeAttribute('data-party'); reactUntil = 0; away = true;
+      } else if (away) {
+        // Back from another tab: a sad look, then straight to the pleading phase (the reader already stopped reading).
+        away = false; ms = onStop(ms); lastY = scrollY;
+        b.dataset.mode = 'sad';
+        phaseT.push(setTimeout(() => startRest(cfg.ladder.length - 1), cfg.awayMs) as unknown as number);
+      }
+    });
+    // The first check waits for `load`, so the frog never delays the first paint (LCP).
+    const init = () => {
+      ready = true; lastY = scrollY;
+      setAnchor(pick());
+      // The other frames are a nicety: they wait 2.5s (or the first scroll), then load at low priority.
+      if (!mq.matches) setTimeout(() => { if ('requestIdleCallback' in window) requestIdleCallback(promote, { timeout: 2000 }); else promote(); }, 2500);
+    };
+    if (document.readyState === 'complete') init(); else addEventListener('load', init, { once: true });
+  }
 </script>
+<style is:inline set:html={motionCss(buddy)}></style>
 <style is:inline>
   /* Mobile and narrow tablets (no free margin beside the text): small and fully visible near the left edge, at the bottom, above the safe area.
      Bottom, because post pages have no sticky header, back-to-top or visible bottom bar, while the top-left
@@ -76,27 +168,29 @@ const img = { alt: '', width: size, height: size, loading: 'lazy', decoding: 'as
       left: calc((var(--sb-gut) - var(--sb-size)) / 2); bottom: 2rem;
     }
   }
-  .sb-frame { display: none; position: absolute; inset: 0; }
-  .sb-frame[data-on], .sb-frame[data-was] { display: block; }
-  .sb-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-  /* New section: gentle crossfade plus a small hop (the frames carry 10% padding, so nothing clips). */
-  .sb-frame[data-on] { animation: sb-in .5s cubic-bezier(.3, 1.4, .5, 1) both; }
-  .sb-frame[data-was] { animation: sb-out .35s ease-out forwards; }
-  /* Gaze, on a calm 20s cycle per expression: the expression for 11s, a glance right toward the text (~2s),
-     then back at the reader (~2s), then the expression again. */
-  .sb-right, .sb-reader { opacity: 0; }
-  .sb-frame[data-on] .sb-expr { animation: sb-g-expr 20s ease-in-out infinite; }
-  .sb-frame[data-on] .sb-right { animation: sb-g-right 20s ease-in-out infinite; }
-  .sb-frame[data-on] .sb-reader { animation: sb-g-reader 20s ease-in-out infinite; }
-  @keyframes sb-in { 0% { opacity: 0; translate: 0 0; } 45% { opacity: 1; translate: 0 -10%; } 100% { opacity: 1; translate: 0 0; } }
-  @keyframes sb-out { to { opacity: 0; } }
-  @keyframes sb-g-expr { 0%, 55% { opacity: 1; } 58%, 82% { opacity: 0; } 85%, 100% { opacity: 1; } }
-  @keyframes sb-g-right { 0%, 55% { opacity: 0; } 58%, 67% { opacity: 1; } 70%, 100% { opacity: 0; } }
-  @keyframes sb-g-reader { 0%, 67% { opacity: 0; } 70%, 82% { opacity: 1; } 85%, 100% { opacity: 0; } }
-  /* Reduced motion: instant swap, no hop, no crossfade, no gaze cycle (gaze frames are never even loaded). */
+  /* Layers: section expressions (.sb-anchors), the other frames (.sb-stack), the joy reaction and the party. All stacked; only one frame is opaque at a time. */
+  .sb-body, .sb-main, .sb-anchors, .sb-stack, .sb-react, .sb-party { position: absolute; inset: 0; }
+  .sb-body { transform-origin: 50% 88%; }
+  .sb-i, .sb-a { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  .sb-a { display: none; }
+  .sb-a[data-on] { display: block; }
+  .sb-i { opacity: 0; }
+  .sb-anchors { opacity: 0; }
+  .sb-react, .sb-party { visibility: hidden; }
+  .scroll-buddy[data-react] .sb-react, .scroll-buddy[data-party] .sb-party { visibility: visible; }
+  /* Scrolling down: a small lean toward the text (the text is always to the frog's right) and a bob. */
+  .scroll-buddy[data-mode="scroll"] .sb-body { animation: sb-bob 420ms ease-in-out infinite; }
+  /* Scrolling up, or back from another tab: slumped. */
+  .scroll-buddy[data-mode="sad"] .sb-body { translate: 0 6%; rotate: -5deg; scale: 1 .95; transition: translate .3s, rotate .3s, scale .3s; }
+  @keyframes sb-bob { 0%, 100% { translate: 0 0; rotate: 3deg; } 50% { translate: 2% -7%; rotate: 7deg; } }
+  @keyframes sb-pop { 0%, 100% { translate: 0 0; scale: 1; } 35% { translate: 0 -18%; scale: .94 1.1; } 70% { translate: 0 0; scale: 1.08 .92; } }
+  @keyframes sb-hop { 0%, 100% { translate: 0 0; scale: 1 1; rotate: 0deg; } 30% { translate: 0 -26%; scale: .94 1.1; rotate: -7deg; } 55% { translate: 0 0; scale: 1.12 .88; rotate: 0deg; } 75% { translate: 0 -14%; scale: 1 1; rotate: 7deg; } }
+  @keyframes sb-hide { 0% { opacity: 0; } 100% { opacity: 1; } }
+  /* Reduced motion: no cycling, bobbing, pleading or party. Only the section expression, swapped instantly as before. */
   @media (prefers-reduced-motion: reduce) {
-    .sb-frame[data-on], .sb-frame[data-on] .sb-expr { animation: none; }
-    .sb-frame[data-was], .sb-right, .sb-reader { display: none; }
+    .sb-stack, .sb-react, .sb-party { display: none !important; }
+    .sb-anchors { opacity: 1 !important; animation: none !important; }
+    .sb-body, .sb-main { animation: none !important; translate: none !important; rotate: none !important; scale: none !important; transition: none !important; }
   }
   @media print { .scroll-buddy { display: none; } }
 </style>
