@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync, statSync, readdirSync } from 'node:fs';
-import { SCROLL_BUDDIES, frameUrl, usedExpressions, expressionFor } from '../data/scroll-buddy.mjs';
+import { SCROLL_BUDDIES, frameUrl, usedExpressions, expressionFor, bubbleFor } from '../data/scroll-buddy.mjs';
 import { initialMotion, onScroll, onStop, sequences, layerFrames, motionCss, loopMs, isClosed, POSES } from './scroll-buddy-motion.mjs';
 
 const dot = SCROLL_BUDDIES.dot;
@@ -10,7 +10,7 @@ const post = (l) => readFileSync(`src/content/posts/${l}/2026-12-04-dot-central-
 test('every frame name used anywhere exists in the frame list', () => {
   const m = dot.motion;
   const names = [dot.intro, ...dot.sections, ...m.sad, ...m.scroll, ...m.react.map((x) => x.frame), ...m.party.loop.map((x) => x.frame),
-    ...m.ladder.flatMap((p) => p.loop.map((x) => x.frame))].filter((n) => n !== 'anchor');
+    ...m.ladder.flatMap((p) => p.loop.map((x) => x.frame)), ...m.bubble.loop.map((x) => x.frame), m.bubble.still].filter((n) => n !== 'anchor');
   for (const name of names) assert.ok(dot.frames[name], name);
   for (const c of dot.closed) assert.ok(dot.frames[c], c);
 });
@@ -163,4 +163,38 @@ test('every frame has a webp under 15KB', () => {
     assert.ok(existsSync(p), p);
     assert.ok(statSync(p).size < 15 * 1024, `${p} is ${statSync(p).size} bytes`);
   }
+});
+
+test('speech bubble: Hebrew only, WhatsApp group link, final copy without guillemets or em-dashes', () => {
+  const he = bubbleFor(dot, 'he');
+  assert.ok(he);
+  assert.equal(he.href, 'https://chat.whatsapp.com/H1FJhw9lUCV8heZMsMjkM7');
+  assert.equal(he.text, 'רוצים לדבר על שלוחים עם עוד אנשים? בואו לקבוצת הווטסאפ שלנו');
+  assert.equal(he.cta, 'לקבוצה');
+  assert.match(he.ctaLabel, /טאב חדש/);
+  assert.ok(he.ctaLabel.startsWith(he.cta), 'the accessible name starts with the visible label');
+  for (const k of ['text', 'cta', 'ctaLabel', 'open', 'close']) assert.ok(he[k] && !/[\u00ab\u00bb\u2014]/.test(he[k]), k);
+  assert.equal(bubbleFor(dot, 'en'), null);
+  assert.equal(bubbleFor(dot, 'ar'), null);
+  assert.deepEqual(Object.keys(dot.bubble), ['he']);
+});
+
+test('bubble faces: the still face is a loaded expression, the loop starts and ends open, closed frames only flash', () => {
+  const b = dot.motion.bubble;
+  assert.ok(usedExpressions(dot).includes(b.still) && !isClosed(dot, b.still), b.still);
+  assert.ok(!isClosed(dot, b.loop[0].frame) && !isClosed(dot, b.loop.at(-1).frame));
+  for (const seg of b.loop) if (isClosed(dot, seg.frame)) assert.ok(seg.ms <= 250, `${seg.frame} held ${seg.ms}ms`);
+  const css = motionCss(dot);
+  assert.doesNotMatch(motionCss(dot, { bubble: false }), /data-mode="bubble"/);
+  assert.match(css, /\[data-mode="bubble"\] \.sb-a\[data-n="wink"\]\{display:block\}/);
+  assert.ok(css.includes(`[data-mode="bubble"][data-live] .sb-happy [data-n="look-reader"]{animation:sb-bubble-look-reader ${loopMs(b.loop)}ms step-end infinite}`));
+});
+
+test('the bubble uses the native popover, and the link opens in a new tab', () => {
+  const c = readFileSync('src/components/ScrollBuddy.astro', 'utf8');
+  assert.match(c, /popovertarget="sb-bubble"/);
+  assert.match(c, /<div class="sb-bubble" id="sb-bubble" popover>/);
+  assert.match(c, /popovertargetaction="hide"/);
+  assert.match(c, /target="_blank" rel="noopener"/);
+  assert.match(readFileSync('src/components/PostPage.astro', 'utf8'), /<ScrollBuddy kind=\{d\.scrollBuddy\} lang=\{lang\} \/>/);
 });

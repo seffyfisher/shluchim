@@ -71,6 +71,25 @@ export const SCROLL_BUDDIES = {
           { frame: 'blink', ms: 160, pose: 'beg' }, { frame: 'look-reader', ms: 1200, pose: 'beg' }, { frame: 'suspicious', ms: 1500, pose: 'droop' },
         ] },
       ],
+      // Tapping the frog (Hebrew only, see `bubble` below): happy while the speech bubble is open, the guilt ladder paused.
+      // `still` is shown until the frames have loaded and under reduced motion (it must be a section/intro expression).
+      // The loop starts and ends on open eyes; the one closed frame (joy) is a short flash between open ones.
+      bubble: {
+        still: 'wink',
+        loop: [{ frame: 'look-reader', ms: 1400 }, { frame: 'joy', ms: 220 }, { frame: 'wink', ms: 900 }, { frame: 'surprise', ms: 600 }, { frame: 'look-reader', ms: 1100 }, { frame: 'wink', ms: 700 }],
+      },
+    },
+    // Speech bubble copy, keyed by page language: the ONE place to edit it. A language without an entry gets no
+    // button and no bubble (the frog stays decorative). The WhatsApp group is Hebrew only, so only `he` is here.
+    bubble: {
+      he: {
+        text: 'רוצים לדבר על שלוחים עם עוד אנשים? בואו לקבוצת הווטסאפ שלנו',
+        cta: 'לקבוצה',
+        ctaLabel: 'לקבוצה של שלוחים בווטסאפ, נפתח בטאב חדש', // starts with the visible label (WCAG 2.5.3, voice control)
+        href: 'https://chat.whatsapp.com/H1FJhw9lUCV8heZMsMjkM7',
+        open: 'הצפרדע: הזמנה לקבוצת הווטסאפ שלנו',
+        close: 'סגירה',
+      },
     },
     // Shown before the reader reaches the first h2.
     intro: 'wink',
@@ -105,3 +124,6 @@ export function expressionFor(buddy, index) {
   if (index < 0 || !buddy.sections.length) return buddy.intro;
   return buddy.sections[index % buddy.sections.length];
 }
+
+/** Speech bubble copy for a page language, or null (no button, no bubble). */
+export const bubbleFor = (buddy, lang) => buddy.bubble?.[lang] ?? null;
