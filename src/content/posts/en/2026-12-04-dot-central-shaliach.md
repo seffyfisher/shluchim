@@ -179,6 +179,19 @@ I learned most of these tips with Grok Bot, and they're laid out in the [Start h
 * **A site blocks its cloud browser?** You can ask it to try through a connected computer. That opens a separate task on the computer, and doesn't guarantee the site will work.
 * **It's stuck?** Open the task in Activity and check whether it's waiting for an approval, a sign-in or a decision from you. Paused it? Resume it. For a recurring task, check the instructions and the time in Scheduled.
 
+## dot vs Grok Bot, in short:
+
+* **Voice call: dot.** You call, and it answers. It just can't call you, you're always the one calling it.
+* **Email: Grok Bot.** dot doesn't have an inbox of its own yet. A shaliach in Grok Bot has its own inbox.
+* **Working without being asked: Grok Bot.** Both run tasks on a schedule. Grok Bot also wakes up when something happens, like an email landing.
+* **How many you get: Grok Bot.** There's one dot. In Grok Bot there's a team of shluchim that talk to each other.
+* **A computer of its own: tie.** Both have a computer and a browser in the cloud. Grok Bot also has a terminal (a command window).
+* **Connections: tie.** Both have a connector catalog. Grok Bot also accepts a custom connection (MCP), and it gets into sites with no connector through its own browser.
+* **Limits:** in dot the daily quota was temporarily raised, and it can go down.
+
+Bottom line, for work I have the team in Grok Bot.
+And for a phone chat, I call Yanush.
+
 Now it's your turn, I'd love to hear what you asked it first and how the experience was.
 
 And if you're building shluchim too, we have a [WhatsApp group](<https://chat.whatsapp.com/H1FJhw9lUCV8heZMsMjkM7>) (the conversation there is in Hebrew), come introduce yourselves :)
