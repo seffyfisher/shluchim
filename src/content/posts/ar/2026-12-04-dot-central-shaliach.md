@@ -64,7 +64,7 @@ translationKey: "2026-12-04-dot-central-shaliach"
 
 في شاشة النشاط لديه (Activity) ترى ما يفعله الآن، وما أنهاه، وما هو مجدول.
 
-![لقطة شاشة لصفحة Activity في dot: قائمة مهام اليوم، تظهر فيها مهمتان عليهما علامة Completed، هما بحث عن أرقام ألعاب الفيديو ومسودة منشور عن dots، أما بقية المهام فمموّهة.](/images/posts/2026-12-04-dot-central-shaliach-activity-355.webp)
+![لقطة شاشة لصفحة Activity في dot: قائمة مهام اليوم، تظهر فيها مهمتان عليهما علامة Completed، هما بحث عن أرقام ألعاب الفيديو ومسودة منشور عن dots، أما بقية المهام فمموّهة.](/images/posts/2026-12-04-dot-central-shaliach-activity-unblurred.webp)
 
 ## أين يظهر الفرق بينه وبين Work أو Codex فعلًا:
 

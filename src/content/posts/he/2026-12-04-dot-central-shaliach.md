@@ -62,7 +62,7 @@ dot הוא עוזר אישי של OpenAI בתוך ChatGPT,
 
 במסך הפעילות שלו (Activity) רואים מה הוא עושה עכשיו, מה סיים ומה מתוזמן.
 
-![צילום מסך של מסך Activity ב־dot: רשימת משימות מהיום, שתיים מהן גלויות וסומנו Completed, מחקר על מספרים למשחקי וידאו וטיוטת פוסט על dots, והשאר מטושטשות](/images/posts/2026-12-04-dot-central-shaliach-activity-355.webp)
+![צילום מסך של מסך Activity ב־dot: רשימת משימות מהיום, שתיים מהן גלויות וסומנו Completed, מחקר על מספרים למשחקי וידאו וטיוטת פוסט על dots, והשאר מטושטשות](/images/posts/2026-12-04-dot-central-shaliach-activity-unblurred.webp)
 
 ## איפה ההבדל מ־Work או מקודקס באמת מורגש:
 
