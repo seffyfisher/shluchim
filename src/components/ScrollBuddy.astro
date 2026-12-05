@@ -4,16 +4,19 @@
 // pleads. Scrolling up or back from another tab: sad. Scrolling down again: a burst of joy. Takeaways: wild joy.
 // Rendered only for posts with `scrollBuddy` in the frontmatter; its CSS and script are inline or bundled with
 // the page, so posts without the flag load nothing. Frame names and timings: src/data/scroll-buddy.mjs.
-import { SCROLL_BUDDIES, SCROLL_BUDDY_SIZE, frameUrl, usedExpressions } from '../data/scroll-buddy.mjs';
+// Languages with `bubble` copy (Hebrew only) also get a tappable frog that opens a WhatsApp invite (native popover).
+import { SCROLL_BUDDIES, SCROLL_BUDDY_SIZE, frameUrl, usedExpressions, bubbleFor } from '../data/scroll-buddy.mjs';
 import { motionCss, layerFrames } from '../lib/scroll-buddy-motion.mjs';
-interface Props { kind: keyof typeof SCROLL_BUDDIES }
+interface Props { kind: keyof typeof SCROLL_BUDDIES; lang: string }
 const buddy = SCROLL_BUDDIES[Astro.props.kind];
 const m = buddy.motion;
+const bubble = bubbleFor(buddy, Astro.props.lang);
 const size = SCROLL_BUDDY_SIZE;
 const img = { alt: '', width: size, height: size, decoding: 'async', draggable: 'false' } as const;
 // Section expressions load lazily and only when shown. Every other frame has no src until the script
 // promotes it after `load` (and never under reduced motion), so the page itself pays for one image.
 const stacked = (name: string) => ({ ...img, 'data-n': name, 'data-src': frameUrl(buddy, name), class: 'sb-i' });
+const WA_PATH = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z';
 const cfg = {
   sections: buddy.sections, intro: buddy.intro, count: m.scroll.length,
   stepPx: m.stepPx, stepMinMs: m.stepMinMs, turnPx: m.turnPx, stopMs: m.stopMs, anchorPollMs: m.anchorPollMs, awayMs: m.awayMs,
@@ -22,8 +25,8 @@ const cfg = {
   ladder: m.ladder.map((p) => ({ name: p.name, at: p.at })),
 };
 ---
-<div class="scroll-buddy" aria-hidden="true" data-mode="rest" data-phase={m.ladder[0].name} data-s="0" data-cfg={JSON.stringify(cfg)}>
-  <div class="sb-body">
+<div class="scroll-buddy" aria-hidden={bubble ? undefined : 'true'} data-mode="rest" data-phase={m.ladder[0].name} data-s="0" data-cfg={JSON.stringify(cfg)}>
+  <div class="sb-body" aria-hidden={bubble ? 'true' : undefined}>
     <div class="sb-main">
       <div class="sb-anchors">
         {usedExpressions(buddy).map((name) => (
@@ -34,7 +37,18 @@ const cfg = {
     </div>
     <div class="sb-react">{m.react.map((x) => <img {...stacked(x.frame)} />)}</div>
     <div class="sb-party">{[...new Set(m.party.loop.map((x) => x.frame))].map((name) => <img {...stacked(name)} />)}</div>
+    {bubble && m.bubble && <div class="sb-happy">{[...new Set(m.bubble.loop.map((x) => x.frame))].map((name) => <img {...stacked(name)} />)}</div>}
   </div>
+  {bubble && (
+    <>
+      <button class="sb-tap" type="button" popovertarget="sb-bubble" aria-controls="sb-bubble" aria-expanded="false" aria-label={bubble.open}></button>
+      <div class="sb-bubble" id="sb-bubble" popover>
+        <p class="sb-bubble-text">{bubble.text}</p>
+        <a class="sb-bubble-cta" href={bubble.href} target="_blank" rel="noopener" aria-label={bubble.ctaLabel}><svg class="sb-wa" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d={WA_PATH} /></svg>{bubble.cta}</a>
+        <button class="sb-bubble-x" type="button" popovertarget="sb-bubble" popovertargetaction="hide" aria-label={bubble.close}><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+      </div>
+    </>
+  )}
 </div>
 <script>
   // CSS-first exception (Seffy's rule): CSS cannot know which h2 section the reader is in, which way they are
@@ -48,7 +62,7 @@ const cfg = {
     const anchors = new Map([...b.querySelectorAll<HTMLElement>('.sb-a')].map((i) => [i.dataset.n!, i]));
     const mq = matchMedia('(prefers-reduced-motion: reduce)');
     let ms = initialMotion(), anchor = cfg.intro, lastY = scrollY, raf = 0, lastPick = 0, reactUntil = 0, ready = false, away = false, live = false, promoted = false;
-    let stopT = 0, reactT = 0, partyT = 0, phaseT: number[] = [];
+    let stopT = 0, reactT = 0, partyT = 0, phaseT: number[] = [], open = false;
     const pick = () => {
       // A handful of rect reads at most every anchorPollMs (layout is clean while scrolling, so no forced reflow).
       const line = innerHeight * 0.4;
@@ -107,6 +121,7 @@ const cfg = {
       if (now - lastPick > cfg.anchorPollMs) { lastPick = now; setAnchor(pick()); }
     };
     const onScrollEvent = () => {
+      if (open) { lastY = scrollY; return; } // the bubble is open: the frog stays happy, nothing else runs
       if (!ready) return;
       clearTimeout(stopT);
       stopT = setTimeout(stop, mq.matches ? 500 : cfg.stopMs) as unknown as number;
@@ -120,7 +135,7 @@ const cfg = {
       const imgs = [...b.querySelectorAll<HTMLImageElement>('img[data-src]')];
       let left = imgs.length;
       for (const i of imgs) {
-        i.addEventListener('load', () => { if (--left === 0) { live = true; if (b.dataset.mode === 'rest') startRest(0); } }, { once: true });
+        i.addEventListener('load', () => { if (--left === 0) { live = true; b.dataset.live = ''; if (b.dataset.mode === 'rest') startRest(0); } }, { once: true });
         i.fetchPriority = 'low'; i.src = i.dataset.src!; i.removeAttribute('data-src');
       }
     }
@@ -128,7 +143,7 @@ const cfg = {
     addEventListener('resize', onScrollEvent, { passive: true });
     mq.addEventListener('change', () => { promote(); if (mq.matches) b.removeAttribute('data-party'); });
     document.addEventListener('visibilitychange', () => {
-      if (!ready || !live || mq.matches) return;
+      if (open || !ready || !live || mq.matches) return;
       if (document.hidden) {
         clearTimeout(stopT); clearTimeout(reactT); clearTimeout(partyT); clearPhases();
         b.removeAttribute('data-react'); b.removeAttribute('data-party'); reactUntil = 0; away = true;
@@ -139,6 +154,33 @@ const cfg = {
         phaseT.push(setTimeout(() => startRest(cfg.ladder.length - 1), cfg.awayMs) as unknown as number);
       }
     });
+    // Speech bubble (Hebrew): opening, closing, Esc and outside clicks are the native popover. JS only because CSS
+    // cannot pause this script's timers (ladder, joy, party), and to keep aria-expanded and focus return in step.
+    const tap = b.querySelector<HTMLButtonElement>('.sb-tap'), pop = b.querySelector<HTMLElement>('.sb-bubble');
+    if (tap && pop) {
+      let hadFocus = false;
+      pop.addEventListener('beforetoggle', (e) => { if ((e as ToggleEvent).newState === 'closed') hadFocus = pop.contains(document.activeElement); });
+      pop.addEventListener('toggle', (e) => {
+        const isOpen = (e as ToggleEvent).newState === 'open';
+        if (isOpen === open) return;
+        open = isOpen;
+        tap.setAttribute('aria-expanded', String(open));
+        if (open) {
+          clearTimeout(stopT); clearTimeout(reactT); clearTimeout(partyT); clearPhases();
+          b.removeAttribute('data-react'); b.removeAttribute('data-party'); reactUntil = 0;
+          b.dataset.mode = 'bubble';
+          promote();
+          return;
+        }
+        // Resume from a clean stop: current section, then the ladder from its first phase (if the frames are loaded).
+        ms = onStop(ms); lastY = scrollY;
+        if (live && !mq.matches) startRest(0); else { b.dataset.mode = 'rest'; b.dataset.phase = cfg.ladder[0].name; }
+        setAnchor(pick());
+        // Closed with X or Esc (focus was inside): give focus back to the frog. An outside click keeps its own target.
+        if (hadFocus && (document.activeElement === document.body || pop.contains(document.activeElement))) tap.focus({ preventScroll: true });
+        hadFocus = false;
+      });
+    }
     // The first check waits for `load`, so the frog never delays the first paint (LCP).
     const init = () => {
       ready = true; lastY = scrollY;
@@ -156,8 +198,8 @@ const cfg = {
      corner holds the header buttons when the page starts; on the left, Hebrew and Arabic lines end there
      (ragged edge), so the frog mostly sits over empty line ends. */
   .scroll-buddy {
-    --sb-size: 3.5rem;
-    position: fixed; z-index: 3; left: calc(.375rem + env(safe-area-inset-left)); bottom: calc(.75rem + env(safe-area-inset-bottom));
+    --sb-size: 3.5rem; --sb-left: calc(.375rem + env(safe-area-inset-left)); --sb-bottom: calc(.75rem + env(safe-area-inset-bottom));
+    position: fixed; z-index: 3; left: var(--sb-left); bottom: var(--sb-bottom);
     width: var(--sb-size); aspect-ratio: 1; pointer-events: none; user-select: none; contain: layout;
   }
   /* Tablet landscape and desktop: centered in the free left margin beside the 46rem page column, sized to it. */
@@ -165,7 +207,7 @@ const cfg = {
     .scroll-buddy {
       --sb-gut: calc((100% - var(--page, 46rem)) / 2);
       --sb-size: clamp(5rem, calc(var(--sb-gut) - 3rem), 9rem);
-      left: calc((var(--sb-gut) - var(--sb-size)) / 2); bottom: 2rem;
+      --sb-left: calc((var(--sb-gut) - var(--sb-size)) / 2); --sb-bottom: 2rem;
     }
   }
   /* Layers: section expressions (.sb-anchors), the other frames (.sb-stack), the joy reaction and the party. All stacked; only one frame is opaque at a time. */
@@ -176,7 +218,7 @@ const cfg = {
   .sb-a[data-on] { display: block; }
   .sb-i { opacity: 0; }
   .sb-anchors { opacity: 0; }
-  .sb-react, .sb-party { visibility: hidden; }
+  .sb-react, .sb-party, .sb-happy { visibility: hidden; }
   .scroll-buddy[data-react] .sb-react, .scroll-buddy[data-party] .sb-party { visibility: visible; }
   /* Scrolling down: a small lean toward the text (the text is always to the frog's right) and a bob. */
   .scroll-buddy[data-mode="scroll"] .sb-body { animation: sb-bob 420ms ease-in-out infinite; }
@@ -188,9 +230,56 @@ const cfg = {
   @keyframes sb-hide { 0% { opacity: 0; } 100% { opacity: 1; } }
   /* Reduced motion: no cycling, bobbing, pleading or party. Only the section expression, swapped instantly as before. */
   @media (prefers-reduced-motion: reduce) {
-    .sb-stack, .sb-react, .sb-party { display: none !important; }
+    .sb-stack, .sb-react, .sb-party, .sb-happy { display: none !important; }
     .sb-anchors { opacity: 1 !important; animation: none !important; }
     .sb-body, .sb-main { animation: none !important; translate: none !important; rotate: none !important; scale: none !important; transition: none !important; }
   }
-  @media print { .scroll-buddy { display: none; } }
+  /* Tappable frog (Hebrew only): a transparent button over the frog's body. The rest of the buddy box stays
+     pointer-events: none, so the text around it stays clickable. */
+  .sb-tap {
+    position: absolute; inset: 8% 10% 4%; padding: 0; border: 0; border-radius: 45%; background: none;
+    pointer-events: auto; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  .sb-tap:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+  /* The bubble is a popover (top layer, fixed to the viewport): above the frog, its tail pointing down at the frog's middle.
+     Same left/bottom variables as the frog, so it follows it on every width. */
+  .sb-bubble {
+    position: fixed; inset: auto; left: var(--sb-left); bottom: calc(var(--sb-bottom) + var(--sb-size) + .75rem); margin: 0;
+    width: min(19rem, calc(100vw - 2 * var(--sb-left))); box-sizing: border-box; overflow: visible;
+    padding-block: .875rem; padding-inline: 1rem 2.25rem; border: 1.5px solid var(--fg); border-radius: 1.125rem;
+    background: var(--bg); color: var(--fg); box-shadow: 0 .5rem 1.5rem rgb(0 0 0 / .18);
+    pointer-events: auto; user-select: text; transform-origin: calc(var(--sb-size) / 2) 100%;
+  }
+  /* The frog's desktop size uses 100% of the viewport width, but inside the bubble (and its tail) 100% means other boxes,
+     so the bubble re-derives the same numbers from 100vw (a scrollbar shifts it by a few px at most). */
+  @media (min-width: 62rem) {
+    .sb-bubble {
+      --sb-gut: calc((100vw - var(--page, 46rem)) / 2); --sb-size: clamp(5rem, calc(var(--sb-gut) - 3rem), 9rem);
+      --sb-left: calc((var(--sb-gut) - var(--sb-size)) / 2);
+    }
+  }
+  .sb-bubble:popover-open { display: flex; flex-direction: column; align-items: flex-start; gap: .625rem; }
+  .sb-bubble::after {
+    content: ''; position: absolute; left: calc(var(--sb-size) / 2 - .5rem); bottom: -.55rem; width: 1rem; height: 1rem;
+    background: var(--bg); border: solid var(--fg); border-width: 0 1.5px 1.5px 0; rotate: 45deg;
+  }
+  .sb-bubble-text { margin: 0; font-size: .9375rem; line-height: 1.45; }
+  .sb-bubble-cta {
+    display: inline-flex; align-items: center; gap: .4em; padding: .4rem .9rem; border-radius: 999px;
+    background: var(--fg); color: var(--bg); font-size: .9375rem; font-weight: 600; text-decoration: none;
+  }
+  .sb-bubble-cta:hover { opacity: .85; }
+  .sb-bubble-cta:focus-visible, .sb-bubble-x:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+  .sb-wa { width: 1.05em; height: 1.05em; fill: #25D366; flex-shrink: 0; }
+  .sb-bubble-x {
+    position: absolute; top: .375rem; inset-inline-end: .375rem; display: grid; place-items: center; width: 1.75rem; height: 1.75rem;
+    padding: 0; border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer;
+  }
+  .sb-bubble-x:hover { background: var(--surface); color: var(--fg); }
+  .sb-bubble-x svg { stroke: currentColor; stroke-width: 2.25; stroke-linecap: round; fill: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    .sb-bubble:popover-open { animation: sb-bubble-in 220ms cubic-bezier(.2, .9, .3, 1.25); }
+  }
+  @keyframes sb-bubble-in { from { opacity: 0; scale: .6; translate: 0 .5rem; } }
+  @media print { .scroll-buddy, .sb-bubble { display: none !important; } }
 </style>

@@ -49,6 +49,7 @@ export function sequences(buddy) {
     react: m.react.map((x) => x.frame),
     party: m.party.loop.map((x) => x.frame),
     ...Object.fromEntries(m.ladder.map((p) => [`ladder:${p.name}`, p.loop.map((x) => x.frame)])),
+    ...(m.bubble ? { bubble: m.bubble.loop.map((x) => x.frame) } : {}),
   };
 }
 
@@ -116,5 +117,18 @@ export function motionCss(buddy) {
   };
   timed('react', '.sb-react', m.react, 1, loopMs(m.react), 'sb-pop');
   timed('party', '.sb-party', m.party.loop, m.party.rounds, m.party.hopMs, 'sb-hop');
+  // Bubble open (data-mode="bubble"): the still expression until the frames are loaded (data-live), then the happy loop.
+  // No other generated rule matches this mode, so the ladder, scroll and sad states are all off while it is open.
+  if (m.bubble) {
+    const B = `${R}[data-mode="bubble"]`, loop = m.bubble.loop, T = loopMs(loop);
+    css.push(`${B} .sb-anchors{opacity:1}${B} .sb-a{display:none}${B} .sb-a[data-n="${m.bubble.still}"]{display:block}`);
+    css.push(`${B}[data-live] .sb-anchors{opacity:0}${B}[data-live] .sb-happy{visibility:visible}`);
+    for (const n of new Set(loop.map((x) => x.frame))) {
+      const kf = `sb-bubble-${n}`;
+      css.push(`@keyframes ${kf}{${opacityFrames(loop, (f) => f === n)}}`);
+      css.push(`${B}[data-live] .sb-happy [data-n="${n}"]{animation:${kf} ${T}ms step-end infinite}`);
+    }
+    css.push(`${B} .sb-body{animation:sb-pop 600ms ease-in-out 1}`);
+  }
   return css.join('\n');
 }

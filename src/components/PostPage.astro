@@ -94,7 +94,7 @@ const jsonLd = [
       )}
     </div>
   </article>
-  {d.scrollBuddy && <ScrollBuddy kind={d.scrollBuddy} />}
+  {d.scrollBuddy && <ScrollBuddy kind={d.scrollBuddy} lang={lang} />}
   <IdeaBlock lang={lang} prompt={prompt} />
   {lang === 'he' && <FeedbackBlock placement="post" />}
   {related.length > 0 && (
