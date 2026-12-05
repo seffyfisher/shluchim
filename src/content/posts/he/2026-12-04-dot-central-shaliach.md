@@ -11,6 +11,7 @@ socialImage: "/images/posts/2026-12-04-dot-central-shaliach-share-1200.webp"
 coverAlt: "איור ויניל של ראש שלוח עם כובע מצחייה שחור עם לוגו צדף לבן קטן על בסיס קטן, ליד ביצת טמגוצ׳י, סיכת נייר וצפרדע ירוקה פרוותית עם פפיון שחור, הצפרדע של dot"
 draft: false
 featured: true
+scrollBuddy: dot
 lang: he
 translationKey: "2026-12-04-dot-central-shaliach"
 ---

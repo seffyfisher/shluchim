@@ -3,6 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { TOPIC_SLUGS } from './data/topics.mjs';
 import { LOCALES } from './i18n/ui.ts';
+import { SCROLL_BUDDY_KEYS } from './data/scroll-buddy.mjs';
 
 // Content is split by language: src/content/posts/{he,en,ar}/<slug>.md and src/content/pages/{he,en,ar}/<name>.md.
 // Entry ids are "<lang>/<slug>". The URL uses only <slug> (Hebrew at the root, English under /en/, Arabic under /ar/).
@@ -42,6 +43,8 @@ const posts = defineCollection({
       heOnly: z.boolean().optional(),
       // hideWaCta: skip the WhatsApp invite line at the end of a Hebrew post (e.g. the WhatsApp group post itself).
       hideWaCta: z.boolean().optional(),
+      // scrollBuddy: opt-in decorative frog that follows the reader and reacts per h2 (manifest: src/data/scroll-buddy.mjs).
+      scrollBuddy: z.enum(SCROLL_BUDDY_KEYS).optional(),
       ...i18nFields,
     }),
 });

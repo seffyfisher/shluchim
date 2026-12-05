@@ -10,6 +10,7 @@ date: 2026-12-04
 socialImage: "/images/posts/2026-12-04-dot-central-shaliach-share-1200.webp"
 coverAlt: "A vinyl-style illustration of a shaliach head in a black baseball cap with a small white shell logo on a small base, next to a Tamagotchi egg, a paperclip and dot's fuzzy green frog with a black bow tie"
 draft: false
+scrollBuddy: dot
 lang: en
 translationKey: "2026-12-04-dot-central-shaliach"
 ---
