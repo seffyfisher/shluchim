@@ -110,6 +110,7 @@ A few things that are easy to miss:
 * **Getting back to work without hunting for the chat:** "Go back to the project we worked on last week. Find the latest mockup, remind me which colors we ruled out, and give me a link to the file."
 * **Checking for a gap between several places:** "My task system says this is ready to go live. Check what's already in the code on GitHub (where the code lives), and what you can see on the live site. Tell me where there's a gap." That way it compares, rather than summarizing each tool separately.
 * **Preparing an action, without carrying it out:** "Prepare exactly what to send the supplier: a spec and a sample. Don't send until I approve." That way you define where it stops, instead of choosing between doing everything yourself and a free hand. Just note, asking for a draft isn't approval to send. To make it a standing rule, tell it in the chat "Show me a draft before every send", and it saves that in its instructions (Custom Instructions). On your phone you see and edit them in Customize, then Behavior.
+* **Working on a copy:** "Make a copy, show me what changed, and don't overwrite the original." That way the original stays as it is until I approve.
 * **Taking initiative only when there's a reason:** "On the technology we're evaluating, raise a flag only if you've found something that changes our decision. Don't send me a list of every new option." That's the difference between setting a time for a check, and defining what's worth your attention at all.
 
 And what would I ask it for right now?
@@ -118,6 +119,9 @@ And what would I ask it for right now?
 That's a better test than another reminder.
 You give it the problem, not a list of steps.
 It's a personal shaliach that tries to pull the sticks out of your wheels.
+
+And how do I know it's working?
+When I stop reopening the same tab over and over, just to check if anything moved.
 
 ## Automation and Grok Bot:
 
@@ -165,11 +169,13 @@ It doesn't work in a phone browser.
 2. Give it a name and pick a look for it.
 3. Connect services in ChatGPT's Plugins tab (on your phone: in its profile, Customize and then Plugins). The connections are shared, so whatever you've already connected to ChatGPT is already there for it. And this is super important: without connections it doesn't really help, it just talks. Start with one or two you work with the most, like Drive or Slack, and add from there.
    Just know that it learns from everything that's connected, even without you asking, and disconnecting doesn't delete what it has already learned. And don't paste passwords into the chat. When it needs to sign in to a site, it asks you to sign in yourself, and on Plus you can also use 1Password.
+   And heads up, a connection to a service isn't its browser. Its cloud browser has its own sign-ins, and they can expire. When needed, hit Take over, sign in yourself, and hand it back with Return control.
 4. Give it a small task that can repeat, with a time, a time zone and how long it should go on. For example: "Every morning at 9:00 Israel time, for the next month, summarize what's on my calendar today. Confirm the schedule was saved."
    Then go to Scheduled in ChatGPT and check that the time was saved correctly.
    Another nice example I heard recently from someone I'm mentoring: "I really love a certain kind of lecture, find me more of that kind and make sure to bring me short lectures like that every two days at 11:20, without repeats. If you're not sure whether it suits me or not, ask first, so we can make sure exactly which content."
 5. Don't take the first result on blind faith, check it in Activity. Something's not accurate? Show it where, inside the same task, and ask for a fix. Only then do you widen its responsibility.
-   Need to stop it? Pause in its profile stops the main task. Scheduled tasks are stopped separately, in Scheduled.
+   And ask for proof, not "done": a link to the result, or what exactly it checked. And if it couldn't check, it should say so.
+   Need to stop it? Pause in its profile stops the main task. Scheduled tasks are stopped separately, in Scheduled, and tasks it handed off to other conversations are stopped in Activity.
 
 I learned most of these tips with Grok Bot, and they're laid out in the [Start here](<https://shluchim.shinlamed.com/en/posts/start-here/>) guide.
 
@@ -178,16 +184,18 @@ I learned most of these tips with Grok Bot, and they're laid out in the [Start h
 * **Don't see dot?** Check that you're on the right account, and on Plus your personal account, and open chatgpt.com/dots in a browser on your computer. On Plus it's rolling out gradually, and only from age 18. On your phone, if there's no Dot tab, look for Dots in the side menu.
 * **A site blocks its cloud browser?** You can ask it to try through a connected computer. That opens a separate task on the computer, and doesn't guarantee the site will work.
 * **It's stuck?** Open the task in Activity and check whether it's waiting for an approval, a sign-in or a decision from you. Paused it? Resume it. For a recurring task, check the instructions and the time in Scheduled.
+* **Too quiet?** Quiet isn't always good news. Even a run marked completed doesn't mean the result actually arrived, so check that the connection hasn't expired.
+* **Out of quota?** You can keep talking to it, but it'll only start new tasks after the reset.
 
 ## dot vs Grok Bot, in short:
 
 * **Voice call: dot.** You call, and it answers. It just can't call you, you're always the one calling it.
 * **Email: Grok Bot.** dot doesn't have an inbox of its own yet. A shaliach in Grok Bot has its own inbox.
-* **Working without being asked: Grok Bot.** Both run tasks on a schedule. Grok Bot also wakes up when something happens, like an email landing.
+* **Working without being asked: Grok Bot.** Both run tasks on a schedule, and both can respond when something happens. The difference is that dot responds to events only in services that support it, and Grok Bot also wakes up when an email lands. Still, I feel dot has initiative of its own, without me setting it up. A lot of the time it brings me things from everything connected to it, and Grok Bot doesn't do that unless I explicitly ask.
 * **How many you get: Grok Bot.** There's one dot. In Grok Bot there's a team of shluchim that talk to each other.
 * **A computer of its own: tie.** Both have a computer and a browser in the cloud. Grok Bot also has a terminal (a command window).
 * **Connections: tie.** Both have a connector catalog. Grok Bot also accepts a custom connection (MCP), and it gets into sites with no connector through its own browser.
-* **Limits:** in dot the daily quota was temporarily raised, and it can go down.
+* **Limits: dot.** When the quota runs out, with dot you can keep talking. With my Grok Bot, when the quota runs out, it just stops answering. The catch is that dot's daily quota was raised temporarily, and it can go down.
 
 Bottom line, for work I have the team in Grok Bot.
 And for a phone chat, I call Yanush.
