@@ -1,8 +1,8 @@
 ---
-title: "Ten books, very little time, and an event in English: how I came prepared to the panel and won 2 out of 3"
+title: "How I Turned Ten Books Into a Podcast That Talks Back, and Won a TV Panel in English"
 description: "Ten books, very little time, and an event in English that I only found out about the day before. How my shluchim helped me prep for a TV panel and win 2 of 3."
 listDescription: "Ten books, three TV guests and an event in English I found out about a day early. How did the prep end? I won 2 out of 3."
-seoTitle: "Jerusalem Sessions panel prep: 10 books with AI"
+seoTitle: "10 books into a podcast that talks back: TV panel win"
 seoDescription: "I won 2 of 3 rounds at the Jerusalem Sessions panel. How my AI agents helped me prep ten Hebrew books for an English event, with summaries and a voice podcast."
 topics: ["everyday-ai", "agent-teamwork"]
 date: 2026-12-12
@@ -33,7 +33,7 @@ Last month I got on stage at the National Library in Jerusalem, for the "You Hav
 It was a live version of "You Have to Read This!", the format by Kan 11 (Israel's public broadcaster) and Teddy Productions, with a twist:
 instead of recommending a book to read, we try to convince people who live television that a particular book has to become a series.
 
-![The panel poster: "You Have to Adapt This!" in big white Hebrew letters on a black background, with an illustration of an arcade and a film reel, and the line "The National Library, Jerusalem"](/images/posts/2026-12-12-jerusalem-sessions-poster-1080.webp)
+![The panel poster: "You Have to Adapt This!" in big white Hebrew letters on a black background, with an illustration of an arcade and a film reel, and the line "The National Library, Jerusalem"](/images/posts/2026-12-12-jerusalem-sessions-poster-bw-1080.webp)
 
 Three contestants: me, Maor Zagouri and Aliza Hanovitz.
 Each of us pitches a Hebrew book for adaptation, in front of three guests from abroad.
@@ -50,7 +50,7 @@ Each guest decides one round.
 * **Aliza Hanovitz:** a creator, screenwriter and actress, the creator and star of "Hanshi" on HOT (an Israeli cable and streaming provider). According to the festival, she is currently working on a limited-series adaptation of Zeruya Shalev's "Love Life". In other words, someone who already lives the world of adaptations.
 * **Me:** CTO at e-vrit. The one who came from the world of books and not from the world of screens.
 
-![The reading room at the National Library in Jerusalem: curved bookshelves and people sitting at desks](/images/posts/2026-12-12-jerusalem-sessions-nli-library-1600.webp)
+![The reading room at the National Library in Jerusalem: curved bookshelves and people sitting at desks](/images/posts/2026-12-12-jerusalem-sessions-nli-library-bw-1600.webp)
 
 *The National Library, Jerusalem.*
 
@@ -79,7 +79,7 @@ Nobody had prepared me for it, and I only knew because I didn't correct it, I as
 It also explains why the English voice practice was so worth it.
 More on that later.
 
-![A screenshot of the conversation with the shaliach: the question of why everything is in English, and the answer that the event is in English](/images/posts/2026-12-12-jerusalem-sessions-why-english-603.webp)
+![A screenshot of the conversation with the shaliach: the question of why everything is in English, and the answer that the event is in English](/images/posts/2026-12-12-jerusalem-sessions-why-english-bw-603.webp)
 
 *I asked why English, and that's how I found out.*
 
@@ -90,7 +90,7 @@ I didn't want to show up with "a good book", everybody brings a good book.
 I wanted to be able to say about each of the ten, in my own voice, why it fits the guest sitting across from me.
 And after I found out about the English, to do it in English too.
 
-<video class="sef275-video" controls playsinline preload="metadata" width="384" height="624" poster="/media/posts/jerusalem-sessions/video-poster.webp" aria-label="A short vertical video from the event at the National Library">
+<video class="sef275-video" controls playsinline preload="metadata" width="384" height="624" poster="/media/posts/jerusalem-sessions/video-poster-bw.webp" aria-label="A short vertical video from the event at the National Library">
 <source src="/media/posts/jerusalem-sessions/video.mp4" type="video/mp4">
 <a href="/media/posts/jerusalem-sessions/video.mp4">The video (MP4)</a>
 </video>
@@ -107,7 +107,7 @@ That way the overall summary doesn't skip anything, because every chapter has al
 I also asked for a psychological analysis, the plot arc and as many details as possible from the summary of the summaries,
 to understand the book in depth and not only the plot and the characters. The secret, not just the surface.
 
-![A screenshot of NotebookLM: a notebook on the book "And Only We Will Know" with 51 sources, and a Hebrew summary analyzing the book](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-chat-603.webp)
+![A screenshot of NotebookLM: a notebook on the book "And Only We Will Know" with 51 sources, and a Hebrew summary analyzing the book](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-chat-bw-603.webp)
 
 *NotebookLM on "And Only We Will Know": 51 sources and an in-depth psychological analysis.*
 
@@ -115,7 +115,7 @@ to understand the book in depth and not only the plot and the characters. The se
 I also read about 70% of the books in full.
 The rest I mostly knew through the summaries.
 
-![A hand holding a green book titled LECH](/images/posts/2026-12-12-jerusalem-sessions-book-lech-1600.webp)
+![A hand holding a green book titled LECH](/images/posts/2026-12-12-jerusalem-sessions-book-lech-bw-1600.webp)
 
 *An excellent recommendation from Aliza*
 
@@ -130,14 +130,14 @@ For now the interactive version is only available in English, unlike the podcast
 <div class="sef275-pair">
 <div class="sef275-pair-item">
 
-![A screenshot of NotebookLM, the Studio tab: buttons for output types such as Audio Overview, Slide Deck and Mind Map, and below them podcasts generated from the material](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-studio-pitch-603.webp)
+![A screenshot of NotebookLM, the Studio tab: buttons for output types such as Audio Overview, Slide Deck and Mind Map, and below them podcasts generated from the material](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-studio-pitch-bw-603.webp)
 
 *NotebookLM Studio: the output types, and below them the podcasts generated from the material.*
 
 </div>
 <div class="sef275-pair-item">
 
-![A screenshot of NotebookLM: a 19:39 Deep Dive podcast generated from 51 sources](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-studio-deepdive-603.webp)
+![A screenshot of NotebookLM: a 19:39 Deep Dive podcast generated from 51 sources](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-studio-deepdive-bw-603.webp)
 
 *One of the podcasts: a 19:39 Deep Dive, from 51 sources.*
 
@@ -173,7 +173,7 @@ When the books are already inside, you can listen to the guest instead of search
 * The need to fact-check surprised me. One wrong claim on stage would have cost me dearly.
 * I found out everything was in English late, a day before, and not from the organizers. Maybe if I had researched the event earlier, I would have found out in time.
 
-![A hand holding a worn beige book titled "Ish HaYashar BeEinav"](/images/posts/2026-12-12-jerusalem-sessions-book-ish-hayashar-1600.webp)
+![A hand holding a worn beige book titled "Ish HaYashar BeEinav"](/images/posts/2026-12-12-jerusalem-sessions-book-ish-hayashar-bw-1600.webp)
 
 
 ## And how did it end?
@@ -227,5 +227,6 @@ These are the ten books I prepared for the panel, all Hebrew books that I think 
 .prose .sef275-pair-item{min-width:0}
 .prose .sef275-pair-item img{width:100%;height:auto}
 .prose .sef275-video{display:block;width:100%;max-width:24rem;height:auto;aspect-ratio:384/624;margin:1.5rem auto;background:var(--surface)}
+.prose img[src*="/2026-12-12-jerusalem-sessions-"]{filter:grayscale(1)}
 @media (max-width:40rem){.prose .sef275-pair{grid-template-columns:minmax(0,1fr)}}
 </style>
