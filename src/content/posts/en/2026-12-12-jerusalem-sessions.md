@@ -1,8 +1,8 @@
 ---
-title: "Ten books, very little time, and an event in English: how I came prepared to the panel and won 2 out of 3"
+title: "How I Turned Ten Books Into a Podcast That Talks Back, and Won a TV Panel in English"
 description: "Ten books, very little time, and an event in English that I only found out about the day before. How my shluchim helped me prep for a TV panel and win 2 of 3."
 listDescription: "Ten books, three TV guests and an event in English I found out about a day early. How did the prep end? I won 2 out of 3."
-seoTitle: "Jerusalem Sessions panel prep: 10 books with AI"
+seoTitle: "10 books into a podcast that talks back: TV panel win"
 seoDescription: "I won 2 of 3 rounds at the Jerusalem Sessions panel. How my AI agents helped me prep ten Hebrew books for an English event, with summaries and a voice podcast."
 topics: ["everyday-ai", "agent-teamwork"]
 date: 2026-12-12
