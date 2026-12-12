@@ -26,7 +26,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 הם לא מחליפים אותנו, אלא עזר כנגדנו,
 ומכפילי כוח משמעותיים לכל תחום (במיוחד בזה שאנחנו רוצים וטובים בו בלי קשר).
 
-<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/989" target="_blank" rel="noopener noreferrer" aria-label="מצרפי המקרים מאת יואב בלום, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-989-bw-160.webp" alt="כריכת הספר מצרפי המקרים מאת יואב בלום" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/989" target="_blank" rel="noopener noreferrer" aria-label="מצרפי המקרים מאת יואב בלום, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-989-160.webp" alt="כריכת הספר מצרפי המקרים מאת יואב בלום" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 
 ## מה הסיפור?
@@ -41,7 +41,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 כל אחד מציע ספר עברי לעיבוד, מול שלושה אורחים מחו"ל.
 כל אורח מכריע בסיבוב אחד.
 
-<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/1554" target="_blank" rel="noopener noreferrer" aria-label="רביעי בערב מאת יעל הדיה, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-1554-bw-160.webp" alt="כריכת הספר רביעי בערב מאת יעל הדיה" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/1554" target="_blank" rel="noopener noreferrer" aria-label="רביעי בערב מאת יעל הדיה, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-1554-160.webp" alt="כריכת הספר רביעי בערב מאת יעל הדיה" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 
 ## מי עוד היה שם?
@@ -58,7 +58,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 
 *הספרייה הלאומית, ירושלים.*
 
-<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/15001" target="_blank" rel="noopener noreferrer" aria-label="בריכה עירונית מאת אדוה בולה, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-15001-bw-160.webp" alt="כריכת הספר בריכה עירונית מאת אדוה בולה" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/15001" target="_blank" rel="noopener noreferrer" aria-label="בריכה עירונית מאת אדוה בולה, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-15001-160.webp" alt="כריכת הספר בריכה עירונית מאת אדוה בולה" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 
 ## מה כזה מסובך?
@@ -82,7 +82,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 ככה גיליתי, יום לפני.
 אף אחד לא הכין אותי לזה, ורק בגלל שלא תיקנתי אותו אלא שאלתי, ידעתי.
 
-<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/35894" target="_blank" rel="noopener noreferrer" aria-label="KKK: יסודותיה של אישה מודרנית מאת פאולינה טוכשניידר, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-35894-bw-160.webp" alt="כריכת הספר KKK: יסודותיה של אישה מודרנית מאת פאולינה טוכשניידר" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/35894" target="_blank" rel="noopener noreferrer" aria-label="KKK: יסודותיה של אישה מודרנית מאת פאולינה טוכשניידר, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-35894-160.webp" alt="כריכת הספר KKK: יסודותיה של אישה מודרנית מאת פאולינה טוכשניידר" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 זה גם מסביר למה האימון הקולי באנגלית היה כל כך שווה.
 ועל זה בהמשך.
@@ -109,7 +109,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 **1. ספר שלם, קובץ לכל פרק.**
 לקחתי ספר שלם וביקשתי לייצר סיכום לכל פרק, כל פרק בקובץ נפרד.
 
-<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/39018" target="_blank" rel="noopener noreferrer" aria-label="ורק אנחנו נדע מאת מגי אוצרי, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-39018-bw-160.webp" alt="כריכת הספר ורק אנחנו נדע מאת מגי אוצרי" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/39018" target="_blank" rel="noopener noreferrer" aria-label="ורק אנחנו נדע מאת מגי אוצרי, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-39018-160.webp" alt="כריכת הספר ורק אנחנו נדע מאת מגי אוצרי" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 **2. סיכום של כל הספר, מתוך הסיכומים.**
 אחר כך ביקשתי קובץ אחד שמסכם את כל הפרקים ביחד, סיכום של כל הספר שבנוי על הסיכומים של כל פרק.
@@ -129,7 +129,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 
 *המלצה מעולה של עליזה*
 
-<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/39589" target="_blank" rel="noopener noreferrer" aria-label="פוסטהיסטוריה מאת אופיר עוז, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-39589-bw-160.webp" alt="כריכת הספר פוסטהיסטוריה מאת אופיר עוז" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/39589" target="_blank" rel="noopener noreferrer" aria-label="פוסטהיסטוריה מאת אופיר עוז, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-39589-160.webp" alt="כריכת הספר פוסטהיסטוריה מאת אופיר עוז" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 **4. פודקאסט אינטראקטיבי באנגלית.**
 את כל החומר שלחתי לשָׁלוּחַ של ג'מיני, והוא הזין את NotebookLM (כלי של גוגל).
@@ -161,7 +161,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 הם עזרו לי לחקור את המשתתפים ואת הספרים, כדי שאוכל להתאים לכל אורח את הספר הכי טוב, או לפחות כמה ספרים טובים.
 שם קרו כמה דברים, וזה שעה לפני האירוע:
 
-<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/34259" target="_blank" rel="noopener noreferrer" aria-label="המורה מאת אלון ארד, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-34259-bw-160.webp" alt="כריכת הספר המורה מאת אלון ארד" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/34259" target="_blank" rel="noopener noreferrer" aria-label="המורה מאת אלון ארד, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-34259-160.webp" alt="כריכת הספר המורה מאת אלון ארד" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 * 10 הפיצ'ים נכתבו מחדש בשפה שלי.
 * שלושת האורחים נחקרו לעומק, ממקורות בינלאומיים, כי הם לא מכאן. ביקשתי סיבות פסיכולוגיות ולא קורות חיים: מה מניע אותם, לא איפה עבדו.
@@ -177,7 +177,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 הניתוח נתן סיכומים, הסיכומים הפכו לפודקאסט, והפודקאסט הפך אותם לקול.
 בלי שרשרת כזו הייתי צריך לבחור: להכיר שלושה ספרים לעומק, או עשרה בשטחיות.
 
-<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/35476" target="_blank" rel="noopener noreferrer" aria-label="מותה של האמת מאת משה פרל, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-35476-bw-160.webp" alt="כריכת הספר מותה של האמת מאת משה פרל" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/35476" target="_blank" rel="noopener noreferrer" aria-label="מותה של האמת מאת משה פרל, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-35476-160.webp" alt="כריכת הספר מותה של האמת מאת משה פרל" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 **ההכנה שחררה לי את הראש.**
 כשהספרים כבר בפנים, אפשר להקשיב לאורח במקום לחפש מה להגיד.
@@ -204,7 +204,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 זה המקרה של רבה, "נפל מן הגג ונתקע".
 בתרגום חופשי: בחור נופל מהגג, נוחת על אישה בדיוק איפה שהוא רוצה לנחות. בלי שהתכוון. קורה.
 
-<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/37100" target="_blank" rel="noopener noreferrer" aria-label="כמה זה חמור מאת נעה כ&quot;ץ, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-37100-bw-160.webp" alt="כריכת הספר כמה זה חמור מאת נעה כ&quot;ץ" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/37100" target="_blank" rel="noopener noreferrer" aria-label="כמה זה חמור מאת נעה כ&quot;ץ, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-37100-160.webp" alt="כריכת הספר כמה זה חמור מאת נעה כ&quot;ץ" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 ופה הגמרא נכנסת לזה ברצינות של שמאי ביטוח.
 על נזק, צער, ימי עבודה שהלכו וריפוי, הוא משלם.
@@ -217,7 +217,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 אני הצעתי את "תנינה במישור החוף", והיא עקפה אותי עם תסריט בן מאות שנים.
 זו תזכורת טובה שעם כל הכבוד, סקס תמיד ימכור יותר :)
 
-<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/27431" target="_blank" rel="noopener noreferrer" aria-label="תנינה במישור החוף מאת טלי כהן־צדק, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-27431-bw-160.webp" alt="כריכת הספר תנינה במישור החוף מאת טלי כהן־צדק" width="160" height="253" loading="lazy" decoding="async"></a></div>
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/27431" target="_blank" rel="noopener noreferrer" aria-label="תנינה במישור החוף מאת טלי כהן־צדק, עמוד הספר ב־e-vrit (נפתח בלשונית חדשה)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-27431-160.webp" alt="כריכת הספר תנינה במישור החוף מאת טלי כהן־צדק" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 
 ## טיפים לדרך:
@@ -247,16 +247,16 @@ translationKey: "2026-12-12-jerusalem-sessions"
 .prose .sef275-pair-item{min-width:0}
 .prose .sef275-pair-item img{width:100%;height:auto}
 .prose .sef275-video{display:block;width:100%;max-width:24rem;height:auto;aspect-ratio:384/624;margin:1.5rem auto;background:var(--surface)}
-.prose img[src*="/2026-12-12-jerusalem-sessions-"]{filter:grayscale(1)}
+.prose img[src*="/2026-12-12-jerusalem-sessions-"]:not(.sef275-cover img){filter:grayscale(1)}
 @media (max-width:40rem){.prose .sef275-pair{grid-template-columns:minmax(0,1fr)}}
 /* Floating book covers (scroll-linked): one small black and white cover at a time drifts in from alternating sides, floats, and leaves. CSS only; a tiny rAF fallback below runs only where animation-timeline is unsupported. */
 .prose .sef275-floats{position:relative;block-size:5rem;margin-block:.5rem;overflow:clip;--dx:1}
 .prose .sef275-floats.sef275-l{--dx:-1}
 .prose .sef275-cover{--r:3deg;position:absolute;inset-block-start:.25rem;inline-size:2.75rem;line-height:0;text-decoration:none;rotate:var(--r);scale:1;transition:scale .25s ease;right:.75rem}
 .prose .sef275-floats.sef275-l .sef275-cover{--r:-3.5deg;right:auto;left:.75rem}
-.prose .sef275-cover img{display:block;inline-size:100%;block-size:auto;aspect-ratio:160/253;max-inline-size:none;border-radius:.2rem;box-shadow:0 .25rem .7rem rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.1);filter:grayscale(1);transition:filter .25s ease}
+.prose .sef275-cover img{display:block;inline-size:100%;block-size:auto;aspect-ratio:160/253;max-inline-size:none;border-radius:.2rem;box-shadow:0 .25rem .7rem rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.1);filter:none;transition:filter .25s ease}
 .prose .sef275-cover:is(:hover,:focus-visible){scale:1.08}
-.prose .sef275-cover:is(:hover,:focus-visible) img{filter:grayscale(1) contrast(1.1) brightness(1.06)}
+.prose .sef275-cover:is(:hover,:focus-visible) img{filter:brightness(1.05) contrast(1.05)}
 .prose .sef275-cover:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:.2rem}
 @media (min-width:64rem){
 .prose .sef275-floats{block-size:0;margin-block:0;overflow:visible;pointer-events:none}
