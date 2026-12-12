@@ -33,7 +33,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 זו הייתה גרסת לייב של הפורמט "אתה חייב לקרוא את זה!" של כאן 11 וטדי הפקות, עם טוויסט:
 במקום להמליץ על ספר לקריאה, אנחנו מנסים לשכנע אנשים שחיים טלוויזיה שספר מסוים חייב להפוך לסדרה.
 
-![כרזת הפאנל: ״אתה חייב לעבד את זה!״ באותיות לבנות גדולות על רקע שחור, עם איור של אכסדרה וסרט צילום, והכיתוב ״הספרייה הלאומית, ירושלים״](/images/posts/2026-12-12-jerusalem-sessions-poster-1080.webp)
+![כרזת הפאנל: ״אתה חייב לעבד את זה!״ באותיות לבנות גדולות על רקע שחור, עם איור של אכסדרה וסרט צילום, והכיתוב ״הספרייה הלאומית, ירושלים״](/images/posts/2026-12-12-jerusalem-sessions-poster-bw-1080.webp)
 
 שלושה מתחרים, אני, מאור זגורי ועליזה חנוביץ.
 כל אחד מציע ספר עברי לעיבוד, מול שלושה אורחים מחו"ל.
@@ -50,7 +50,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 * **עליזה חנוביץ:** יוצרת, תסריטאית ושחקנית, היוצרת והכוכבת של "חאנשי" ב־HOT. לפי הפסטיבל, היא עובדת כרגע על עיבוד לסדרה מצומצמת של "חיי אהבה" של צרויה שלו. כלומר, מישהי שכבר חיה את עולם העיבודים.
 * **אני:** סמנכ"ל הטכנולוגיות ב־e-vrit. האחד שהגיע מעולם הספרים ולא מעולם המסך.
 
-![אולם הקריאה בספרייה הלאומית בירושלים: מדפי ספרים מעוגלים ואנשים יושבים ליד שולחנות](/images/posts/2026-12-12-jerusalem-sessions-nli-library-1600.webp)
+![אולם הקריאה בספרייה הלאומית בירושלים: מדפי ספרים מעוגלים ואנשים יושבים ליד שולחנות](/images/posts/2026-12-12-jerusalem-sessions-nli-library-bw-1600.webp)
 
 *הספרייה הלאומית, ירושלים.*
 
@@ -79,7 +79,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 זה גם מסביר למה האימון הקולי באנגלית היה כל כך שווה.
 ועל זה בהמשך.
 
-![צילום מסך של השיחה עם השלוח: השאלה למה הכול באנגלית, והתשובה שהאירוע באנגלית](/images/posts/2026-12-12-jerusalem-sessions-why-english-603.webp)
+![צילום מסך של השיחה עם השלוח: השאלה למה הכול באנגלית, והתשובה שהאירוע באנגלית](/images/posts/2026-12-12-jerusalem-sessions-why-english-bw-603.webp)
 
 *שאלתי למה באנגלית, וככה גיליתי.*
 
@@ -90,7 +90,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 רציתי להיות מסוגל להגיד על כל אחד מהעשרה, בקול שלי, למה הוא מתאים לאורח שיושב מולי.
 ואחרי שגיליתי על האנגלית, גם לעשות את זה באנגלית.
 
-<video class="sef275-video" controls playsinline preload="metadata" width="384" height="624" poster="/media/posts/jerusalem-sessions/video-poster.webp" aria-label="סרטון אנכי קצר מהאירוע בספרייה הלאומית">
+<video class="sef275-video" controls playsinline preload="metadata" width="384" height="624" poster="/media/posts/jerusalem-sessions/video-poster-bw.webp" aria-label="סרטון אנכי קצר מהאירוע בספרייה הלאומית">
 <source src="/media/posts/jerusalem-sessions/video.mp4" type="video/mp4">
 <a href="/media/posts/jerusalem-sessions/video.mp4">הסרטון (MP4)</a>
 </video>
@@ -107,7 +107,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 ביקשתי גם ניתוח פסיכולוגי, מהלך עלילה וכמה שיותר פרטים מתוך הסיכום של הסיכומים,
 כדי להבין לעומק את הספר ולא רק את העלילה והדמויות. סוג של הסוד ולא רק הפשט.
 
-![צילום מסך של NotebookLM: מחברת על הספר ״ורק אנחנו נדע״ עם 51 מקורות, וסיכום בעברית של ניתוח הספר](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-chat-603.webp)
+![צילום מסך של NotebookLM: מחברת על הספר ״ורק אנחנו נדע״ עם 51 מקורות, וסיכום בעברית של ניתוח הספר](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-chat-bw-603.webp)
 
 *NotebookLM על "ורק אנחנו נדע": 51 מקורות וניתוח פסיכולוגי לעומק.*
 
@@ -115,7 +115,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 בערך 70% מהספרים קראתי גם במלואם.
 את השאר הכרתי בעיקר דרך הסיכומים.
 
-![יד מחזיקה ספר בכריכה ירוקה עם הכותרת LECH](/images/posts/2026-12-12-jerusalem-sessions-book-lech-1600.webp)
+![יד מחזיקה ספר בכריכה ירוקה עם הכותרת LECH](/images/posts/2026-12-12-jerusalem-sessions-book-lech-bw-1600.webp)
 
 *המלצה מעולה של עליזה*
 
@@ -130,14 +130,14 @@ translationKey: "2026-12-12-jerusalem-sessions"
 <div class="sef275-pair">
 <div class="sef275-pair-item">
 
-![צילום מסך של NotebookLM, לשונית Studio: כפתורי סוגי הפלט, כמו Audio Overview, Slide Deck ו־Mind Map, ומתחתיהם פודקאסטים שנוצרו מהחומר](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-studio-pitch-603.webp)
+![צילום מסך של NotebookLM, לשונית Studio: כפתורי סוגי הפלט, כמו Audio Overview, Slide Deck ו־Mind Map, ומתחתיהם פודקאסטים שנוצרו מהחומר](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-studio-pitch-bw-603.webp)
 
 *Studio ב־NotebookLM: סוגי הפלט, ומתחתם הפודקאסטים שנוצרו מהחומר.*
 
 </div>
 <div class="sef275-pair-item">
 
-![צילום מסך של NotebookLM: פודקאסט Deep Dive באורך 19:39 שנוצר מ־51 מקורות](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-studio-deepdive-603.webp)
+![צילום מסך של NotebookLM: פודקאסט Deep Dive באורך 19:39 שנוצר מ־51 מקורות](/images/posts/2026-12-12-jerusalem-sessions-notebooklm-studio-deepdive-bw-603.webp)
 
 *אחד הפודקאסטים: Deep Dive באורך 19:39, מ־51 מקורות.*
 
@@ -173,7 +173,7 @@ translationKey: "2026-12-12-jerusalem-sessions"
 * הצורך בבדיקת העובדות הפתיע אותי. טענה שגויה אחת על הבמה הייתה עולה לי ביוקר.
 * את העובדה שהכול באנגלית גיליתי מאוחר, יום לפני, ולא מהמארגנים. אולי אם הייתי חוקר על האירוע יותר מוקדם, הייתי מגלה את זה בזמן.
 
-![יד מחזיקה ספר משופשף בכריכה בז׳ עם הכותרת ״איש הישר בעיניו״](/images/posts/2026-12-12-jerusalem-sessions-book-ish-hayashar-1600.webp)
+![יד מחזיקה ספר משופשף בכריכה בז׳ עם הכותרת ״איש הישר בעיניו״](/images/posts/2026-12-12-jerusalem-sessions-book-ish-hayashar-bw-1600.webp)
 
 
 ## ואיך היה בסוף?
@@ -227,5 +227,6 @@ translationKey: "2026-12-12-jerusalem-sessions"
 .prose .sef275-pair-item{min-width:0}
 .prose .sef275-pair-item img{width:100%;height:auto}
 .prose .sef275-video{display:block;width:100%;max-width:24rem;height:auto;aspect-ratio:384/624;margin:1.5rem auto;background:var(--surface)}
+.prose img[src*="/2026-12-12-jerusalem-sessions-"]{filter:grayscale(1)}
 @media (max-width:40rem){.prose .sef275-pair{grid-template-columns:minmax(0,1fr)}}
 </style>
