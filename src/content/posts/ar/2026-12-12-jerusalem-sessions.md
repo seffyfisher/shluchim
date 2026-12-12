@@ -291,4 +291,4 @@ c.style.opacity=o;c.style.transform='translate('+d*x+'rem,'+y+'rem) rotate('+d*a
 function on(){if(!tick)tick=requestAnimationFrame(frame)}
 addEventListener('scroll',on,{passive:true});addEventListener('resize',on);frame();
 })();
-<\/script>
+</script>
