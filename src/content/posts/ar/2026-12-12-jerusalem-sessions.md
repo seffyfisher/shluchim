@@ -23,6 +23,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 يجب أن أقول إن الـshluchim ساعدوني كثيرًا جدًا، لكن لا شيء يضاهي أن تحب الكتب فعلًا وتعيشها.
 لست متأكدًا أن هذا كان سينجح في مجال آخر لا أعيشه كل يوم.
 
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/989" target="_blank" rel="noopener noreferrer" aria-label="صانعو المصادفات (Matzrefei HaMikrim) لـيوآف بلوم، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-989-bw-160.webp" alt="غلاف كتاب صانعو المصادفات (Matzrefei HaMikrim) لـيوآف بلوم" width="160" height="253" loading="lazy" decoding="async"></a></div>
+
 الـshluchim، كما يدل اسمهم، مساعدونا ومن نرسلهم ليعملوا عنا.
 لا يحلّون محلّنا، بل هم عون إلى جانبنا،
 ومضاعِفات قوة حقيقية في أي مجال (خصوصًا في مجال نريده ونجيده أصلًا).
@@ -40,6 +42,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 كل واحد منا يقترح كتابًا عبريًا للاقتباس، أمام ثلاثة ضيوف من الخارج.
 وكل ضيف يحسم جولة واحدة.
 
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/1554" target="_blank" rel="noopener noreferrer" aria-label="الأربعاء مساءً (Revi'i BaErev) لـيائيل هديه، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-1554-bw-160.webp" alt="غلاف كتاب الأربعاء مساءً (Revi'i BaErev) لـيائيل هديه" width="160" height="253" loading="lazy" decoding="async"></a></div>
+
 
 ## من كان هناك أيضًا؟
 
@@ -54,6 +58,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 ![قاعة القراءة في المكتبة الوطنية في القدس: رفوف كتب مقوّسة وأشخاص يجلسون إلى الطاولات](/images/posts/2026-12-12-jerusalem-sessions-nli-library-bw-1600.webp)
 
 *المكتبة الوطنية، القدس.*
+
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/15001" target="_blank" rel="noopener noreferrer" aria-label="مسبح البلدية (Bricha Ironit) لـأدفا بولا، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-15001-bw-160.webp" alt="غلاف كتاب مسبح البلدية (Bricha Ironit) لـأدفا بولا" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 
 ## ما الذي كان معقّدًا إلى هذا الحد؟
@@ -73,6 +79,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 أحد الـshluchim عندي أعدّ لي مستندًا بالإنجليزية.
 بدل أن أطلب منه التحويل إلى العبرية، سألته: لماذا بالإنجليزية أصلًا؟
 فأجاب أن الفعالية بالإنجليزية، وأنني ربما لم أنتبه.
+
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/35894" target="_blank" rel="noopener noreferrer" aria-label="KKK: أسس المرأة العصرية (KKK: Yesodotehah shel Isha Modernit) لـباولينا توخشنايدر، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-35894-bw-160.webp" alt="غلاف كتاب KKK: أسس المرأة العصرية (KKK: Yesodotehah shel Isha Modernit) لـباولينا توخشنايدر" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 هكذا اكتشفت الأمر، قبل يوم واحد.
 لم يهيّئني أحد لذلك، ولم أعرف إلا لأنني لم أصحّحه، بل سألته.
@@ -102,6 +110,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 **1. كتاب كامل، وملف لكل فصل.**
 أخذت كتابًا كاملًا وطلبت ملخصًا لكل فصل، وكل فصل في ملف منفصل.
 
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/39018" target="_blank" rel="noopener noreferrer" aria-label="ووحدنا سنعرف (VeRak Anachnu Neda) لـماغي أوتسري، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-39018-bw-160.webp" alt="غلاف كتاب ووحدنا سنعرف (VeRak Anachnu Neda) لـماغي أوتسري" width="160" height="253" loading="lazy" decoding="async"></a></div>
+
 **2. ملخص للكتاب كله، مبني على الملخصات.**
 بعد ذلك طلبت ملفًا واحدًا يلخّص الفصول كلها معًا، أي ملخصًا للكتاب كله مبنيًّا على ملخصات الفصول.
 وهكذا لا يتخطى الملخص العام شيئًا، لأن كل فصل مرّ أصلًا بملخصه الخاص.
@@ -119,6 +129,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 ![يد تمسك كتابًا بغلاف أخضر عنوانه LECH](/images/posts/2026-12-12-jerusalem-sessions-book-lech-bw-1600.webp)
 
 *توصية ممتازة من عليزا*
+
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/39589" target="_blank" rel="noopener noreferrer" aria-label="ما بعد التاريخ (Post-Historia) لـأوفير عوز، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-39589-bw-160.webp" alt="غلاف كتاب ما بعد التاريخ (Post-Historia) لـأوفير عوز" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 **4. بودكاست تفاعلي بالإنجليزية.**
 أرسلت كل المادة إلى الـshaliach الخاص بـGemini، فغذّى بها NotebookLM (أداة من Google).
@@ -150,6 +162,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 ساعدوني على البحث عن المشاركين وعن الكتب، لأطابق لكل ضيف أفضل كتاب، أو على الأقل بضعة كتب جيدة.
 هناك حدثت عدة أمور، وكان هذا قبل الفعالية بساعة:
 
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/34259" target="_blank" rel="noopener noreferrer" aria-label="المعلّم (HaMore) لـألون أراد، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-34259-bw-160.webp" alt="غلاف كتاب المعلّم (HaMore) لـألون أراد" width="160" height="253" loading="lazy" decoding="async"></a></div>
+
 * أُعيدت كتابة العروض العشرة بلغتي أنا.
 * بُحث عن الضيوف الثلاثة بعمق، في مصادر دولية، لأنهم ليسوا من هنا. طلبت أسبابًا نفسية لا سِيَرًا ذاتية: ما الذي يحرّكهم، لا أين عملوا.
 * نال كل ضيف درجة أمام كل واحد من الكتب العشرة.
@@ -159,6 +173,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 **6. قبيل الجلسة مباشرة.**
 قبيل الفعالية مباشرة، وحين صرت أعرف من يجلس أمامي بعد البروفة النهائية،
 كان بإمكاني أن أتخذ قرارًا أخيرًا في الوقت الحقيقي، لكنني وصلت مستعدًّا بما يناسب كل واحد منهم.
+
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/35476" target="_blank" rel="noopener noreferrer" aria-label="موت الحقيقة (Motah shel HaEmet) لـموشيه بيرل، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-35476-bw-160.webp" alt="غلاف كتاب موت الحقيقة (Motah shel HaEmet) لـموشيه بيرل" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 **كل خطوة وفّرت عليّ التي بعدها.**
 التحليل أعطى ملخصات، والملخصات صارت بودكاست، والبودكاست حوّلها إلى صوت.
@@ -189,6 +205,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 إنها حالة ربّه (Rabbah)، "سقط من السطح وانغرس".
 بترجمة حرّة: شاب يسقط من السطح، فيهبط على امرأة بالضبط حيث يريد أن يهبط. دون قصد. يحدث.
 
+<div class="sef275-floats sef275-r"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/37100" target="_blank" rel="noopener noreferrer" aria-label="كم هذا خطير (Kama Ze Chamur) لـنوعا كاتس، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-37100-bw-160.webp" alt="غلاف كتاب كم هذا خطير (Kama Ze Chamur) لـنوعا كاتس" width="160" height="253" loading="lazy" decoding="async"></a></div>
+
 وهنا يدخل التلمود في الموضوع بجدّية خبير تأمين.
 عن الضرر والألم وأيام العمل الضائعة والعلاج، يدفع.
 أما عن الإذلال فلا، لأنه "لا مسؤولية عن الإذلال ما لم يقصد".
@@ -199,6 +217,8 @@ translationKey: "2026-12-12-jerusalem-sessions"
 
 أنا اقترحت "تمساحة في السهل الساحلي"، وهي تجاوزتني بسيناريو عمره مئات السنين.
 وهذا تذكير جيد بأنه مع كل الاحترام، الجنس يبيع دائمًا أكثر :)
+
+<div class="sef275-floats sef275-l"><a class="sef275-cover" href="https://www.e-vrit.co.il/product/27431" target="_blank" rel="noopener noreferrer" aria-label="تمساحة في السهل الساحلي (Tanina BaMishor HaHof) لـتالي كوهين تسيدك، صفحة الكتاب في e-vrit (يفتح في تبويب جديد)"><img src="/images/posts/2026-12-12-jerusalem-sessions-cover-27431-bw-160.webp" alt="غلاف كتاب تمساحة في السهل الساحلي (Tanina BaMishor HaHof) لـتالي كوهين تسيدك" width="160" height="253" loading="lazy" decoding="async"></a></div>
 
 
 ## نصائح للطريق:
@@ -230,4 +250,45 @@ translationKey: "2026-12-12-jerusalem-sessions"
 .prose .sef275-video{display:block;width:100%;max-width:24rem;height:auto;aspect-ratio:384/624;margin:1.5rem auto;background:var(--surface)}
 .prose img[src*="/2026-12-12-jerusalem-sessions-"]{filter:grayscale(1)}
 @media (max-width:40rem){.prose .sef275-pair{grid-template-columns:minmax(0,1fr)}}
+/* Floating book covers (scroll-linked): one small black and white cover at a time drifts in from alternating sides, floats, and leaves. CSS only; a tiny rAF fallback below runs only where animation-timeline is unsupported. */
+.prose .sef275-floats{position:relative;block-size:5rem;margin-block:.5rem;overflow:clip;--dx:1}
+.prose .sef275-floats.sef275-l{--dx:-1}
+.prose .sef275-cover{--r:3deg;position:absolute;inset-block-start:.25rem;inline-size:2.75rem;line-height:0;text-decoration:none;rotate:var(--r);scale:1;transition:scale .25s ease;right:.75rem}
+.prose .sef275-floats.sef275-l .sef275-cover{--r:-3.5deg;right:auto;left:.75rem}
+.prose .sef275-cover img{display:block;inline-size:100%;block-size:auto;aspect-ratio:160/253;max-inline-size:none;border-radius:.2rem;box-shadow:0 .25rem .7rem rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.1);filter:grayscale(1);transition:filter .25s ease}
+.prose .sef275-cover:is(:hover,:focus-visible){scale:1.08}
+.prose .sef275-cover:is(:hover,:focus-visible) img{filter:grayscale(1) contrast(1.1) brightness(1.06)}
+.prose .sef275-cover:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:.2rem}
+@media (min-width:64rem){
+.prose .sef275-floats{block-size:0;margin-block:0;overflow:visible;pointer-events:none}
+.prose .sef275-cover{inline-size:4.25rem;inset-block-start:.5rem;pointer-events:auto;right:auto;left:calc(100% + 1.75rem)}
+.prose .sef275-floats.sef275-l .sef275-cover{left:auto;right:calc(100% + 1.75rem)}
+}
+@keyframes sef275-strip{0%{opacity:0;transform:translateX(calc(var(--dx)*4.5rem)) rotate(calc(var(--dx)*9deg))}25%{opacity:1;transform:none}75%{opacity:1;transform:none}100%{opacity:0;transform:translateX(calc(var(--dx)*4.5rem)) rotate(calc(var(--dx)*-9deg))}}
+@keyframes sef275-drift{0%{opacity:0;transform:translate(calc(var(--dx)*4rem),2.75rem) rotate(calc(var(--dx)*10deg))}22%{opacity:1;transform:translate(0,1rem) rotate(0deg)}78%{opacity:1;transform:translate(0,-1rem) rotate(0deg)}100%{opacity:0;transform:translate(calc(var(--dx)*4rem),-2.75rem) rotate(calc(var(--dx)*-10deg))}}
+@keyframes sef275-bob{from{translate:0 -.25rem}to{translate:0 .25rem}}
+@media (prefers-reduced-motion:no-preference){
+.prose .sef275-cover{animation:sef275-bob 5.5s ease-in-out infinite alternate}
+@supports (animation-timeline:view()){
+.prose .sef275-cover{animation:sef275-strip linear both,sef275-bob 5.5s ease-in-out infinite alternate;animation-timeline:view(),auto;animation-range:entry 0% exit 100%,normal}
+@media (min-width:64rem){.prose .sef275-cover{animation-name:sef275-drift,sef275-bob}}
+}
+}
 </style>
+
+
+<script>
+(function(){
+if(CSS.supports('animation-timeline: view()')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var els=[].slice.call(document.querySelectorAll('.sef275-floats')),wide=matchMedia('(min-width:64rem)'),tick=0;
+function lerp(a,b,t){return a+(b-a)*t}
+function frame(){tick=0;var vh=innerHeight,w=wide.matches;els.forEach(function(box){var c=box.firstElementChild,r=box.getBoundingClientRect(),h=c.offsetHeight||80,p=(vh-r.top)/(vh+h);if(p<0||p>1){c.style.opacity=0;return}
+var d=box.classList.contains('sef275-l')?-1:1,o,x,y,a;
+if(p<.25){var t=p/.25;o=t;x=lerp(w?4:4.5,0,t);y=w?lerp(2.75,1,t):0;a=lerp(w?10:9,0,t)}
+else if(p<.75){var u=(p-.25)/.5;o=1;x=0;y=w?lerp(1,-1,u):0;a=0}
+else{var s=(p-.75)/.25;o=1-s;x=lerp(0,w?4:4.5,s);y=w?lerp(-1,-2.75,s):0;a=lerp(0,w?-10:-9,s)}
+c.style.opacity=o;c.style.transform='translate('+d*x+'rem,'+y+'rem) rotate('+d*a+'deg)'})}
+function on(){if(!tick)tick=requestAnimationFrame(frame)}
+addEventListener('scroll',on,{passive:true});addEventListener('resize',on);frame();
+})();
+<\/script>
