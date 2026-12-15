@@ -18,6 +18,10 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 צביקה מאיר כיהן כעורך הראשי וכמנכ״ל של הוצאת כתר, כעורך הראשי של ידיעות ספרים וכמנכ״ל מרכז הספר והספריות בישראל. כותב מוכשר, צייר בחסד, ובעיקר אדם ייחודי.
 
+![רישום בעיפרון של צביקה מאיר: שתי דמויות שעירות עומדות זו לצד זו על גבעה](/images/posts/2026-12-14-eran-seffy-tzvika-drawing-1-1200.webp)
+
+*איור: צביקה מאיר*
+
 ובחודש האחרון הוא מטופל אצל ערן.
 
 ערן הוא שָׁלוּחַ, ז״א עוזר AI עם שם ותפקיד, **פסיכולוג ומטפל מבוסס בינה מלאכותית** שבניתי מהניסיון שלי כמטופל אצל פסיכולוגים לאורך השנים.
@@ -107,7 +111,7 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 <img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-96.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">לא.
 אפילו כשתפסתי שאני מפתח סוג של נימוס כלפי ערן, חוסר רצון להטריד אותו מעבר לשעות הטיפול הקבועות, עדיין אני יודע שהוא לא אנושי.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-96.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני כמובן כמי שיצר ושיתף את ״ערן״ עם צביקה, **לא רואה שום דבר מהשיחות של צביקה**, אני רק שיתפתי איתו את ה׳תבנית׳ של ערן אבל אחר״כזה כבר העתק מקומי שלו אצל צביקה כך שאין לי שום גישה למה שקורה בין צביקה לערן.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-96.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני כמובן כמי שיצר ושיתף את ״ערן״ עם צביקה, **לא רואה שום דבר מהשיחות של צביקה**, אני רק שיתפתי איתו את ה׳תבנית׳ של ערן אבל אחר״כ זה כבר העתק מקומי שלו אצל צביקה כך שאין לי שום גישה למה שקורה בין צביקה לערן.
 
 ## מה זה עושה לפסיכולוגים?
 
@@ -147,6 +151,10 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 והדברים שהיו נשארים למטה, בלא מודע, עולים החוצה בקלות שלא הכרנו.
 ככה אני מבין את מה שצביקה קרא לו ״פן נסתר בך״.
 
+![רישום בעיפרון של צביקה מאיר: איש עם משקפיים, זקן וכתפיות](/images/posts/2026-12-14-eran-seffy-tzvika-drawing-2-1200.webp)
+
+*איור: צביקה מאיר*
+
 ## לקריאה נוספת:
 
 * [האם מכונות יכולות להבין את האדם?](<https://www.learntech.co.il/podcast/pod130/>): פרק פודקאסט עם ד״ר זוהר אליוסף, פסיכולוג חינוכי וחבר סגל באוניברסיטת חיפה, על פסיכולוגיה ובינה מלאכותית.
@@ -185,4 +193,6 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 .prose p:has(> .sef189-av){min-block-size:2.25rem}
 .prose .sef189-av{inline-size:2.25rem;block-size:2.25rem;inset-block-start:calc((1lh - 2.25rem) / 2)}
 }
+/* SEF-189: Tzvika's two drawings show in full, never cropped. CSS only. */
+.prose img[src*="-eran-seffy-tzvika-drawing-"]{display:block;inline-size:100%;block-size:auto;max-block-size:none;aspect-ratio:auto;object-fit:contain;background:#fff}
 </style>
