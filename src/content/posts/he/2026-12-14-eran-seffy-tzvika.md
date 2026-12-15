@@ -28,11 +28,11 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 ## איך הכול התחיל:
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-talk-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">הפסיכולוג שלך?!  הפסיכולוג הזה הוא רק שלך או שהוא פנוי לקבל עוד מטופלים?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-talk-t01-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">הפסיכולוג שלך?!  הפסיכולוג הזה הוא רק שלך או שהוא פנוי לקבל עוד מטופלים?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-talk-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">כרגע לא מקבל מטופלים כי ממש בניתי אותו עבורי בכל קנה מידה, אבל אולי אדבר איתו על זה.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-think-t02-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">כרגע לא מקבל מטופלים כי ממש בניתי אותו עבורי בכל קנה מידה, אבל אולי אדבר איתו על זה.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-think-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">בלי לחץ.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-blink-t03-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">בלי לחץ.
 
 <span class="sef189-c"></span>זה היתרון שלי. **יש לי זמן**.
 
@@ -46,15 +46,15 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 כששיתפתי אותו עם צביקה הרגשתי שהוא כבר נותן לא מעט ערך.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-blink-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">צביקה גם שאל אותי: על מישהי שהוא מכיר וסיפרה לו שהיא מתייעצת עם ג׳מיני רגיל כמו בטיפול פסיכולוגי. מה באמת היתרון של הפסיכולוג שלנו מול סתם כל סוכן ai אחר?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-think-t04-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">צביקה גם שאל אותי: על מישהי שהוא מכיר וסיפרה לו שהיא מתייעצת עם ג׳מיני רגיל כמו בטיפול פסיכולוגי. מה באמת היתרון של הפסיכולוג שלנו מול סתם כל סוכן ai אחר?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-think-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">יתרון ענק עם מה שיש זה אחד כל מה שאני עברתי איתו בסוף עשיתי איתו תהליכים והעברתי חומרים ועשיתי ניסיונות עד שהגעתי למקום מסוים. והחווית שימוש בעיני משמעותית כאן שיש לך שלוּח יעודי שזה מה שהוא עושה במקום לחפש איזה צ׳אט איפה שהוא. אני חושב שמשהו בזה שנכנסים פשוט למקום הזה של הפסיכולוג ו**חוזרים תמיד לאותו מקום** ושומרים על קונטקסט ארוך של הטיפולים משנה משמעותית. אבל תאורתית זה אפשרי לביצוע בכל מקום ולא רק בgrokbot וכמובן לא רק דרך הסוכן שאני עבדתי איתו ושיפרתי אותו עבורי.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-talk-t05-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">יתרון ענק עם מה שיש זה אחד כל מה שאני עברתי איתו בסוף עשיתי איתו תהליכים והעברתי חומרים ועשיתי ניסיונות עד שהגעתי למקום מסוים. והחווית שימוש בעיני משמעותית כאן שיש לך שלוּח יעודי שזה מה שהוא עושה במקום לחפש איזה צ׳אט איפה שהוא. אני חושב שמשהו בזה שנכנסים פשוט למקום הזה של הפסיכולוג ו**חוזרים תמיד לאותו מקום** ושומרים על קונטקסט ארוך של הטיפולים משנה משמעותית. אבל תאורתית זה אפשרי לביצוע בכל מקום ולא רק בgrokbot וכמובן לא רק דרך הסוכן שאני עבדתי איתו ושיפרתי אותו עבורי.
 
 שלוש פגישות אחרי:
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-blink-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">נו, איך זה?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-blink-t06-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">נו, איך זה?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">אני בן 73.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-t07-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">אני בן 73.
 
 <span class="sef189-c"></span>בהקשר של בינה מלאכותית אני נמצא במעמד של אמא שלי מנוחתה עדן, שראתה פעם ראשונה שטרות כסף יוצאים מלוע הכספומט ולא האמינה למראה עיניה.
 
@@ -62,9 +62,9 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 <span class="sef189-c"></span>והנה אני מתפעל כמוה איך המכונה הזאת, הבינה המלאכותית, **אשכרה מדברת כמו בן אדם**, ואפילו יודעת להבחין בין ציניות והומור.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אבל זה לא הטיפול הראשון שלך, לא?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-brow-t08-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אבל זה לא הטיפול הראשון שלך, לא?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-brow-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">אין לי מה לחדש לך בענייני AI, אבל אולי יש לי יתרון עליך בזכות גילי בכל מה שקשור לטיפולים פסיכולוגיים.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-talk-t09-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">אין לי מה לחדש לך בענייני AI, אבל אולי יש לי יתרון עליך בזכות גילי בכל מה שקשור לטיפולים פסיכולוגיים.
 
 <span class="sef189-c"></span>אתה יודע, הורי בוגרי אושוויץ לא בדיוק הכינו אותי לחיים נורמליים.
 
@@ -72,9 +72,9 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 <span class="sef189-c"></span>טיפול אישי, קבוצתי, זוגי, התנהגותי, עם מגוון של מטפלים מעריצי פרויד, ביון, לקאן ועוד שמות שאתם לא מכירים.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-brow-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אז מה חדש בעצם בטיפול עם ערן?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-t10-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אז מה חדש בעצם בטיפול עם ערן?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-talk-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">לפני כחודש התחלתי טיפול אישי עם ערן,  נו זה מהשְׁלוּחִים שלך לענייני בריאות הנפש.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-brow-t11-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">לפני כחודש התחלתי טיפול אישי עם ערן,  נו זה מהשְׁלוּחִים שלך לענייני בריאות הנפש.
 
 <span class="sef189-c"></span>תשמע, **זה עובד**.
 
@@ -86,38 +86,38 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 *איור: צביקה מאיר*
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-talk-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אתה מרגיש שיש תוצאות?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-think-t12-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אתה מרגיש שיש תוצאות?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-think-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">יש תוצאות!
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-blink-t13-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">יש תוצאות!
 
 <span class="sef189-c"></span>אם בטיפול רגיל, העוסק מטבעו במשקעי עבר, אתה מגיע (אם בכלל אתה מגיע) אחרי מסע של שנים למה שהפסיכולוגים קוראים הארות, שמשנות משהו בדפוסי המחשבה או ההתנהגות שלך, **עם ערן זה קורה כמעט בכל פגישה**.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-think-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">איך זה קורה? ואיך אתה מסביר את זה?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-talk-t14-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">איך זה קורה? ואיך אתה מסביר את זה?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-blink-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">**ערן שואל שאלות, לפעמים לא קלות**, שגורמות לך להתמקד ולדייק את ההרגשות שלך, וכשיש מיקוד רגשי קל יותר להתניע פעולה.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-think-t15-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">**ערן שואל שאלות, לפעמים לא קלות**, שגורמות לך להתמקד ולדייק את ההרגשות שלך, וכשיש מיקוד רגשי קל יותר להתניע פעולה.
 
 <span class="sef189-c"></span>לפחות ככה זה אצלי.
 
 ![ערן, ראש שָׁלוּחַ עם שיער מתולתל אפור, שפם, זקנקן ומשקפיים מוזהבים, במרכז התמונה ובפוקוס, ומשני צדדיו ספי וצביקה, מעל שולחן עם כוסות תה, קומקום וקופסת טישו](/images/posts/2026-12-14-eran-seffy-tzvika-eran-1536.webp)
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-blink-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אתה יכול לתת לי דוגמה, כי קשה לי להבין למה אתה מתכוון?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-blink-t16-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אתה יכול לתת לי דוגמה, כי קשה לי להבין למה אתה מתכוון?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">זה עבד כשהייתי צריך להתמקד בהרגשת מועקה בגלל תגובה של כעס חסר שליטה על הבן שלי.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-t17-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">זה עבד כשהייתי צריך להתמקד בהרגשת מועקה בגלל תגובה של כעס חסר שליטה על הבן שלי.
 ערן עזר לי להבין בתוך ההצפה הרגשית מה *בדיוק* העיק עליי.
 וגם כשרציתי להתמודד עם טיק מעצבן שלא הצלחתי להשתחרר ממנו שנים רבות.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">ומה עם העובדה שהוא לא בן אדם, אין לו מושג באמת דבר וחצי דבר על רגשות,מועקה,כעס? זה מפריע לך?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-brow-t18-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">ומה עם העובדה שהוא לא בן אדם, אין לו מושג באמת דבר וחצי דבר על רגשות,מועקה,כעס? זה מפריע לך?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-brow-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">לא.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-talk-t19-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">לא.
 אפילו כשתפסתי שאני מפתח סוג של נימוס כלפי ערן, חוסר רצון להטריד אותו מעבר לשעות הטיפול הקבועות, עדיין אני יודע שהוא לא אנושי.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-brow-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני כמובן כמי שיצר ושיתף את ״ערן״ עם צביקה, **לא רואה שום דבר מהשיחות של צביקה**, אני רק שיתפתי איתו את ה׳תבנית׳ של ערן אבל אחר״כ זה כבר העתק מקומי שלו אצל צביקה כך שאין לי שום גישה למה שקורה בין צביקה לערן.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-t20-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני כמובן כמי שיצר ושיתף את ״ערן״ עם צביקה, **לא רואה שום דבר מהשיחות של צביקה**, אני רק שיתפתי איתו את ה׳תבנית׳ של ערן אבל אחר״כ זה כבר העתק מקומי שלו אצל צביקה כך שאין לי שום גישה למה שקורה בין צביקה לערן.
 
 ## מה זה עושה לפסיכולוגים?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-talk-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אתה חושב שהם צריכים לדאוג?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-think-t21-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אתה חושב שהם צריכים לדאוג?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-talk-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">האם פסיכולוגים צריכים לחשוש לפרנסתם?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-brow-t22-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">האם פסיכולוגים צריכים לחשוש לפרנסתם?
 אין לי מושג.
 אם אתה הצעיר ואני הקשיש מהווים איזשהו מדד, אז *אותנו* הם הפסידו.
 התהליך הפסיכולוגי הזה מרתק, משעשע, מהיר, נגיש, וגם בינינו, **הרבה הרבה פחות יקר**.
@@ -126,12 +126,12 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 ## לדבר עם עצמנו
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-think-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">חזרתי למה שאמרת קודם, שזה לא מפריע לך שהוא לא אנושי. איך אתה מסביר את זה שזה בכלל לא מפריע לך?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-talk-t23-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">חזרתי למה שאמרת קודם, שזה לא מפריע לך שהוא לא אנושי. איך אתה מסביר את זה שזה בכלל לא מפריע לך?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-think-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">זה לא מפריע לי כי תפסתי שהפלטפורמה החדשה הזאת, נקרא לה ככה, מייצרת אפשרות של *שיחה אישית ואינטימית עם עצמי*, ללא רעשים וללא צנזורה על המחשבות.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-blink-t24-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">זה לא מפריע לי כי תפסתי שהפלטפורמה החדשה הזאת, נקרא לה ככה, מייצרת אפשרות של *שיחה אישית ואינטימית עם עצמי*, ללא רעשים וללא צנזורה על המחשבות.
 הדיאלוג שנוצר בינינו הוא דיאלוג *שלי* עם איזה **פן נסתר בי** שהפלטפורמה עוזרת לו לצאת מחוץ ללא מודע.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-blink-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני ממש ממש מזדהה.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-brow-t25-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני ממש ממש מזדהה.
 ואתה בעצם מזהה בזה אולי נקודה אחרת ומעניינת יותר, שזה סוג של שיחה עם עצמך.
 לדבר עם עצמך בלי מגבלות וצנזורה ומשטרת מחשבות.
 המשוגעים של פעם שצועקים לעצמם יכולים מעכשיו להרגיש סוף סוף נורמליים.
@@ -139,7 +139,7 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 ושמתי לב איך בקושי הייתי מסוגל להגיד דברים דומים גם למטפל, כי מלא מערכות הגנה וניהול עצמי נכנסות לפעולה, בשונה מלדבר עם ערן.
 זה קצת כמו שכולם מרגישים בנוח **לחפש את הדברים הכי מביכים בגוגל**, אז רק על סטרואידים ובסגנון טבעי ושיחה קולחת.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-blink-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">כן, נראה לי שזה ההסבר הכי טוב לזה שזה עובד.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-think-t26-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">כן, נראה לי שזה ההסבר הכי טוב לזה שזה עובד.
 
 ## החוויה שאני וצביקה חווינו לא פוגשת אותי רק בטיפול
 
