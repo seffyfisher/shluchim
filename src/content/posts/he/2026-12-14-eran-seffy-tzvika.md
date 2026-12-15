@@ -28,11 +28,11 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 ## איך הכול התחיל:
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-96.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">צביקה: הפסיכולוג שלך?!  הפסיכולוג הזה הוא רק שלך או שהוא פנוי לקבל עוד מטופלים?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-96.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">הפסיכולוג שלך?!  הפסיכולוג הזה הוא רק שלך או שהוא פנוי לקבל עוד מטופלים?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-96.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני: כרגע לא מקבל מטופלים כי ממש בניתי אותו עבורי בכל קנה מידה, אבל אולי אדבר איתו על זה.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-96.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">כרגע לא מקבל מטופלים כי ממש בניתי אותו עבורי בכל קנה מידה, אבל אולי אדבר איתו על זה.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-96.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">צביקה: בלי לחץ.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-96.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">בלי לחץ.
 
 <span class="sef189-c"></span>זה היתרון שלי. יש לי זמן.
 
@@ -48,13 +48,13 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 <img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-96.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">צביקה גם שאל אותי: על מישהי שהוא מכיר וסיפרה לו שהיא מתייעצת עם ג׳מיני רגיל כמו בטיפול פסיכולוגי. מה באמת היתרון של הפסיכולוג שלנו מול סתם כל סוכן ai אחר?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-96.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני:‏יתרון ענק עם מה שיש זה אחד כל מה שאני עברתי איתו בסוף עשיתי איתו תהליכים והעברתי חומרים ועשיתי ניסיונות עד שהגעתי למקום מסוים. והחווית שימוש בעיני משמעותית כאן שיש לך שלוּח יעודי שזה מה שהוא עושה במקום לחפש איזה צ׳אט איפה שהוא. אני חושב שמשהו בזה שנכנסים פשוט למקום הזה של הפסיכולוג וחוזרים תמיד לאותו מקום ושומרים על קונטקסט ארוך של הטיפולים משנה משמעותית. אבל תאורתית זה אפשרי לביצוע בכל מקום ולא רק בgrokbot וכמובן לא רק דרך הסוכן שאני עבדתי איתו ושיפרתי אותו עבורי.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-96.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">יתרון ענק עם מה שיש זה אחד כל מה שאני עברתי איתו בסוף עשיתי איתו תהליכים והעברתי חומרים ועשיתי ניסיונות עד שהגעתי למקום מסוים. והחווית שימוש בעיני משמעותית כאן שיש לך שלוּח יעודי שזה מה שהוא עושה במקום לחפש איזה צ׳אט איפה שהוא. אני חושב שמשהו בזה שנכנסים פשוט למקום הזה של הפסיכולוג וחוזרים תמיד לאותו מקום ושומרים על קונטקסט ארוך של הטיפולים משנה משמעותית. אבל תאורתית זה אפשרי לביצוע בכל מקום ולא רק בgrokbot וכמובן לא רק דרך הסוכן שאני עבדתי איתו ושיפרתי אותו עבורי.
 
 שלוש פגישות אחרי:
 
 <img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-96.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">נו, איך זה?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-96.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">צביקה: אני בן 73.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-96.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">אני בן 73.
 
 <span class="sef189-c"></span>בהקשר של בינה מלאכותית אני נמצא במעמד של אמא שלי מנוחתה עדן, שראתה פעם ראשונה שטרות כסף יוצאים מלוע הכספומט ולא האמינה למראה עיניה.
 
