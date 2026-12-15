@@ -7,7 +7,7 @@ const post = readFileSync(new URL('../content/posts/he/2026-12-14-eran-seffy-tzv
 const P = '2026-12-14-eran-seffy-tzvika-avatar-';
 const NAMES = { seffy: 'ספי', tzvika: 'צביקה' };
 const file = (name) => new URL('../../public/images/posts/' + name, import.meta.url);
-const turns = [...post.matchAll(new RegExp('<img class="sef189-av" src="/images/posts/(' + P + '(seffy|tzvika)-rest-256\\.webp)" data-anim="/images/posts/(' + P + '(seffy|tzvika)-(talk|think|blink|nod|brow)-256\\.webp)" alt="([^"]*)"', 'g'))]
+const turns = [...post.matchAll(new RegExp('<img class="sef189-av" src="/images/posts/(' + P + '(seffy|tzvika)-(?:nod-)?rest-256\\.webp)" data-anim="/images/posts/(' + P + '(seffy|tzvika)-(talk|think|blink|nod|brow)-256\\.webp)" alt="([^"]*)"', 'g'))]
   .map(([, rest, speaker, anim, animSpeaker, motion, alt]) => ({ rest, speaker, anim, animSpeaker, motion, alt }));
 
 test('every dialogue avatar starts on its speaker\'s still pose and names an animated file', () => {
@@ -17,6 +17,7 @@ test('every dialogue avatar starts on its speaker\'s still pose and names an ani
     assert.equal(t.animSpeaker, t.speaker, `turn ${n + 1} speaker`);
     assert.equal(t.alt, NAMES[t.speaker], `turn ${n + 1} alt`);
     statSync(file(t.rest));
+    assert.equal(t.rest.includes('-nod-rest-'), t.motion === 'nod', 'turn ' + (n + 1) + ': nod turns rest on the first frame of their own nod file');
     assert.ok(readFileSync(file(t.anim)).includes('ANMF'), t.anim + ' is not an animated WebP');
     assert.ok(!readFileSync(file(t.rest)).includes('ANMF'), t.rest + ' should be still');
   }

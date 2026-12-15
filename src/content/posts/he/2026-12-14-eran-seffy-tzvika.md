@@ -54,7 +54,7 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 <img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-blink-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">נו, איך זה?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">אני בן 73.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">אני בן 73.
 
 <span class="sef189-c"></span>בהקשר של בינה מלאכותית אני נמצא במעמד של אמא שלי מנוחתה עדן, שראתה פעם ראשונה שטרות כסף יוצאים מלוע הכספומט ולא האמינה למראה עיניה.
 
@@ -72,7 +72,7 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 <span class="sef189-c"></span>טיפול אישי, קבוצתי, זוגי, התנהגותי, עם מגוון של מטפלים מעריצי פרויד, ביון, לקאן ועוד שמות שאתם לא מכירים.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אז מה חדש בעצם בטיפול עם ערן?
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אז מה חדש בעצם בטיפול עם ערן?
 
 <img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-brow-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">לפני כחודש התחלתי טיפול אישי עם ערן,  נו זה מהשְׁלוּחִים שלך לענייני בריאות הנפש.
 
@@ -102,7 +102,7 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 
 <img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-blink-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אתה יכול לתת לי דוגמה, כי קשה לי להבין למה אתה מתכוון?
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">זה עבד כשהייתי צריך להתמקד בהרגשת מועקה בגלל תגובה של כעס חסר שליטה על הבן שלי.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-nod-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">זה עבד כשהייתי צריך להתמקד בהרגשת מועקה בגלל תגובה של כעס חסר שליטה על הבן שלי.
 ערן עזר לי להבין בתוך ההצפה הרגשית מה *בדיוק* העיק עליי.
 וגם כשרציתי להתמודד עם טיק מעצבן שלא הצלחתי להשתחרר ממנו שנים רבות.
 
@@ -111,7 +111,7 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 <img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-tzvika-talk-256.webp" alt="צביקה" width="48" height="48" loading="lazy" decoding="async">לא.
 אפילו כשתפסתי שאני מפתח סוג של נימוס כלפי ערן, חוסר רצון להטריד אותו מעבר לשעות הטיפול הקבועות, עדיין אני יודע שהוא לא אנושי.
 
-<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני כמובן כמי שיצר ושיתף את ערן עם צביקה, **לא רואה שום דבר מהשיחות של צביקה**, אני רק שיתפתי איתו את ה״תבנית״ של ערן אבל אחר״כ זה כבר העתק מקומי שלו אצל צביקה כך שאין לי שום גישה למה שקורה בין צביקה לערן.
+<img class="sef189-av" src="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-rest-256.webp" data-anim="/images/posts/2026-12-14-eran-seffy-tzvika-avatar-seffy-nod-256.webp" alt="ספי" width="48" height="48" loading="lazy" decoding="async">אני כמובן כמי שיצר ושיתף את ערן עם צביקה, **לא רואה שום דבר מהשיחות של צביקה**, אני רק שיתפתי איתו את ה״תבנית״ של ערן אבל אחר״כ זה כבר העתק מקומי שלו אצל צביקה כך שאין לי שום גישה למה שקורה בין צביקה לערן.
 
 ## מה זה עושה לפסיכולוגים?
 
