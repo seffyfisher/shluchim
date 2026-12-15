@@ -197,5 +197,5 @@ translationKey: "2026-12-14-eran-seffy-tzvika"
 .prose img[src*="-eran-seffy-tzvika-drawing-"]{display:block;inline-size:100%;block-size:auto;max-block-size:none;aspect-ratio:auto;object-fit:contain;background:#fff}
 /* SEF-189: small caption tight under Tzvika's two drawings. CSS only. */
 .prose p:has(> .image-enlarge > img[src*="-eran-seffy-tzvika-drawing-"]){margin-block-end:4px}
-.prose p:has(> .image-enlarge > img[src*="-eran-seffy-tzvika-drawing-"]) + p{margin-block-start:0;font-size:.5em;line-height:1.2}
+.prose p:has(> .image-enlarge > img[src*="-eran-seffy-tzvika-drawing-"]) + p{margin-block:0 2.5em;font-size:.5em;line-height:1.2}
 </style>
