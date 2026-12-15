@@ -1,42 +1,46 @@
-// SEF-189: the speaker avatars in the Eran/Tzvika post must vary as you scroll.
+// SEF-189: the speaker avatars in the Eran/Tzvika post show a still pose and name an animated file that varies as you scroll.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, statSync } from 'node:fs';
 
 const post = readFileSync(new URL('../content/posts/he/2026-12-14-eran-seffy-tzvika.md', import.meta.url), 'utf8');
+const P = '2026-12-14-eran-seffy-tzvika-avatar-';
 const NAMES = { seffy: 'ספי', tzvika: 'צביקה' };
-const turns = [...post.matchAll(/<img class="sef189-av" src="\/images\/posts\/(2026-12-14-eran-seffy-tzvika-avatar-(seffy|tzvika)-(talk|think|blink|nod|brow)-t(\d{2})-256\.webp)" alt="([^"]*)"/g)]
-  .map(([, file, speaker, motion, turn, alt]) => ({ file, speaker, motion, turn: Number(turn), alt }));
+const file = (name) => new URL('../../public/images/posts/' + name, import.meta.url);
+const turns = [...post.matchAll(new RegExp('<img class="sef189-av" src="/images/posts/(' + P + '(seffy|tzvika)-rest-256\\.webp)" data-anim="/images/posts/(' + P + '(seffy|tzvika)-(talk|think|blink|nod|brow)-256\\.webp)" alt="([^"]*)"', 'g'))]
+  .map(([, rest, speaker, anim, animSpeaker, motion, alt]) => ({ rest, speaker, anim, animSpeaker, motion, alt }));
 
-test('every dialogue avatar is a per-turn animated file', () => {
+test('every dialogue avatar starts on its speaker\'s still pose and names an animated file', () => {
   assert.equal(turns.length, (post.match(/class="sef189-av"/g) || []).length);
   assert.equal(turns.length, 26);
-  turns.forEach((t, i) => {
-    assert.equal(t.turn, i + 1, `turn ${i + 1} file numbering`);
-    assert.equal(t.alt, NAMES[t.speaker], `turn ${t.turn} alt`);
-    assert.ok(existsSync(new URL('../../public/images/posts/' + t.file, import.meta.url)), t.file);
-  });
+  for (const [n, t] of turns.entries()) {
+    assert.equal(t.animSpeaker, t.speaker, `turn ${n + 1} speaker`);
+    assert.equal(t.alt, NAMES[t.speaker], `turn ${n + 1} alt`);
+    statSync(file(t.rest));
+    assert.ok(readFileSync(file(t.anim)).includes('ANMF'), t.anim + ' is not an animated WebP');
+    assert.ok(!readFileSync(file(t.rest)).includes('ANMF'), t.rest + ' should be still');
+  }
 });
 
 test('no two adjacent avatars share a motion, whoever speaks', () => {
   for (let i = 1; i < turns.length; i++) assert.notEqual(turns[i].motion, turns[i - 1].motion, `turns ${i} and ${i + 1}`);
 });
 
-test("a speaker never repeats the motion of their own previous turn", () => {
+test('a speaker never repeats the motion of their own previous turn', () => {
   const last = {};
-  for (const t of turns) {
-    assert.notEqual(t.motion, last[t.speaker], `turn ${t.turn} (${t.speaker})`);
+  for (const [n, t] of turns.entries()) {
+    assert.notEqual(t.motion, last[t.speaker], `turn ${n + 1} (${t.speaker})`);
     last[t.speaker] = t.motion;
   }
 });
 
-test('adjacent avatars start their motion at different times', () => {
-  const firstFrameMs = (file) => {
-    const b = readFileSync(new URL('../../public/images/posts/' + file, import.meta.url));
-    const i = b.indexOf('ANMF');
-    assert.ok(i > 0, file + ' is not an animated WebP');
-    return b.readUIntLE(i + 8 + 12, 3);
-  };
-  const holds = turns.map((t) => firstFrameMs(t.file));
-  for (let i = 1; i < holds.length; i++) assert.notEqual(holds[i], holds[i - 1], `turns ${i} and ${i + 1} rest-frame length`);
+test('all avatar files together stay under 1MB', () => {
+  const names = new Set(turns.flatMap((t) => [t.rest, t.anim]));
+  const bytes = [...names].reduce((sum, n) => sum + statSync(file(n)).size, 0);
+  assert.ok(bytes < 1_000_000, `${bytes} bytes`);
+});
+
+test('the swap script respects reduced motion and only swaps on screen', () => {
+  assert.match(post, /prefers-reduced-motion: reduce/);
+  assert.match(post, /IntersectionObserver/);
 });
