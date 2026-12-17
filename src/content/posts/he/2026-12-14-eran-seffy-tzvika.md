@@ -9,7 +9,7 @@ topics: ["everyday-ai", "grok-bot"]
 date: 2026-12-14
 socialImage: "/images/posts/2026-12-14-eran-seffy-tzvika-share-1200.webp"
 coverAlt: "שלושה ראשי שְׁלוּחִים בסגנון ויניל סביב שולחן תה נמוך: ספי עם כובע מצחייה שחור, ערן עם תלתלים אפורים ומשקפיים מוזהבים, וצביקה עם זקן לבן ומשקפיים עגולים"
-draft: true
+draft: false
 lang: he
 translationKey: "2026-12-14-eran-seffy-tzvika"
 ---
