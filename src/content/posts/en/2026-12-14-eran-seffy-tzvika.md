@@ -4,7 +4,7 @@ emoji: "🛋️"
 description: "Can the crazy people of old who shouted at themselves finally feel normal? Tzvika Meir and I talk about therapy with Eran, an AI shaliach I built, and about talking to yourself with no thought police."
 listDescription: "Can the crazy people of old who shouted at themselves finally feel normal? Tzvika Meir and I talk about therapy with Eran, an AI shaliach I built, and about talking to yourself with no thought police."
 seoTitle: "Talking to yourself: AI as a psychologist, with Tzvika Meir"
-seoDescription: "Tzvika Meir, former CEO and editor in chief at Keter, is in therapy with Eran, an AI shaliach I built. On AI psychotherapy and talking to yourself unfiltered."
+seoDescription: "Tzvika Meir, who served as CEO and editor in chief at Keter, is in therapy with Eran, an AI shaliach I built. On AI psychotherapy and talking to yourself unfiltered."
 topics: ["everyday-ai", "grok-bot"]
 date: 2026-12-14
 socialImage: "/images/posts/2026-12-14-eran-seffy-tzvika-share-1200.webp"
