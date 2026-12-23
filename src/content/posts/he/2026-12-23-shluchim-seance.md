@@ -203,10 +203,6 @@ translationKey: "2026-12-23-shluchim-seance"
 אשמח לשמוע מה אתה חושב :)
 
 
-## מקורות:
-
-- Wharton, *Playing Pretend: Expert Personas Don't Improve Factual Accuracy* (Prompting Science Report 4, דצמבר 2025): https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/
-- מקורות ציטוטים מאומתים של מקלוהן: ראיון עם סטאדס טרקל, רדיו WFMT (1 ביולי 1966); תיקון הייחוס לג'ון מ. קלקין, *Saturday Review* (18 במרץ 1967).
 
 <style>
 /* SEF-330: the McLuhan shaliach APNG (256px source) is never shown wider than 256px; the seance GIF (960px) is never wider than its source. CSS only. */
