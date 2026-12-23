@@ -3,7 +3,7 @@ title: "סיאנס ב-AI: איך להעלות באוב את מי שרוצים"
 emoji: "🔮"
 description: "שתי דרכים מעשיות לבנות סיאנס דיגיטלי עם מנטורים שכבר אינם איתנו: שיטת שני הפסנתרים של ד\"ר אושי שוהם קראוס, וגרסת Grok Bot שלי שנגמרת בשָׁלוּחַ קבוע שתמיד איתך."
 seoTitle: "שְׁלוּחִים בסיאנס: איך להעלות באוב את מי שרוצים | שְׁלוּחִים"
-seoDescription: 'שתי דרכים מעשיות לבנות סיאנס דיגיטלי עם מנטורים שכבר אינם איתנו: שיטת שני הפסנתרים של ד"ר אושי שוהם קראוס, וגרסת Grok Bot שנגמרת בשָׁלוּחַ קבוע שתמיד איתך.'
+seoDescription: 'שתי דרכים מעשיות לבנות סיאנס דיגיטלי עם מנטורים שכבר אינם איתנו: שיטת שני הפסנתרים של ד"ר אושי שוהם קראוס, וגרסת Grok Bot שלי שנגמרת בשָׁלוּחַ קבוע שתמיד איתך.'
 topics: ["grok-bot", "everyday-ai"]
 date: 2026-12-23
 socialImage: "/images/posts/2026-12-23-shluchim-seance-hero.png"
@@ -66,7 +66,8 @@ translationKey: "2026-12-23-shluchim-seance"
 אושי מציע כאן מהלך מפתיע: לא קוראים הכול, ולא עוצרים לפחד מהזיות.
 
 <figure>
-<img src="/images/posts/2026-12-23-shluchim-seance-oshi-quality-table.png" alt="צילום מסך מהשיטה של אושי: טבלת ציוני איכות שChatGPT נתן למחקר שחזר מPerplexity, לפי תחומים" loading="lazy" decoding="async">
+<button class="image-enlarge" type="button" popovertarget="sef330-shot-1" aria-label="הגדלת צילום המסך: צילום מסך מהשיטה של אושי: טבלת ציוני איכות שChatGPT נתן למחקר שחזר מPerplexity, לפי תחומים"><img src="/images/posts/2026-12-23-shluchim-seance-oshi-quality-table.png" alt="צילום מסך מהשיטה של אושי: טבלת ציוני איכות שChatGPT נתן למחקר שחזר מPerplexity, לפי תחומים" loading="lazy" decoding="async"></button>
+<span id="sef330-shot-1" class="image-viewer" popover role="dialog" aria-label="הגדלת צילום המסך" tabindex="-1"><span class="image-viewer-tools"><button type="button" class="image-viewer-reset">איפוס</button><a href="/images/posts/2026-12-23-shluchim-seance-oshi-quality-table.png">מקור</a><button type="button" popovertarget="sef330-shot-1" popovertargetaction="hide" aria-label="סגירת צילום המסך המוגדל" autofocus>סגירה</button></span><span class="image-viewer-scroll" tabindex="0" aria-label="הגדלת צילום המסך: פלוס ומינוס להגדלה, חצים להזזה ו־0 לאיפוס."><img src="/images/posts/2026-12-23-shluchim-seance-oshi-quality-table.png" alt="צילום מסך מהשיטה של אושי: טבלת ציוני איכות שChatGPT נתן למחקר שחזר מPerplexity, לפי תחומים" loading="lazy" decoding="async" draggable="false"></span><span class="image-viewer-hint">צביטה, לחיצה כפולה או גלגלת על התמונה להגדלה. גרירה להזזה.</span></span>
 <figcaption>בשיטה של אושי: ChatGPT בודק ומדרג את איכות המחקר שחזר מ-Perplexity</figcaption>
 </figure>
 
@@ -112,7 +113,8 @@ translationKey: "2026-12-23-shluchim-seance"
 בGrok Bot בנינו שָׁלוּחַ קבוע של מארשל מקלוהן, בארבעה שלבים:
 
 <figure>
-<img src="/images/posts/2026-12-23-shluchim-seance-S1-mcluhan-choice.png" alt="צילום מסך מGrok Bot: בקשה לבחור את מארשל מקלוהן כדמות הסיאנס, והתשובה עם שלבי העבודה" loading="lazy" decoding="async">
+<button class="image-enlarge" type="button" popovertarget="sef330-shot-2" aria-label="הגדלת צילום המסך: צילום מסך מGrok Bot: בקשה לבחור את מארשל מקלוהן כדמות הסיאנס, והתשובה עם שלבי העבודה"><img src="/images/posts/2026-12-23-shluchim-seance-S1-mcluhan-choice.png" alt="צילום מסך מGrok Bot: בקשה לבחור את מארשל מקלוהן כדמות הסיאנס, והתשובה עם שלבי העבודה" loading="lazy" decoding="async"></button>
+<span id="sef330-shot-2" class="image-viewer" popover role="dialog" aria-label="הגדלת צילום המסך" tabindex="-1"><span class="image-viewer-tools"><button type="button" class="image-viewer-reset">איפוס</button><a href="/images/posts/2026-12-23-shluchim-seance-S1-mcluhan-choice.png">מקור</a><button type="button" popovertarget="sef330-shot-2" popovertargetaction="hide" aria-label="סגירת צילום המסך המוגדל" autofocus>סגירה</button></span><span class="image-viewer-scroll" tabindex="0" aria-label="הגדלת צילום המסך: פלוס ומינוס להגדלה, חצים להזזה ו־0 לאיפוס."><img src="/images/posts/2026-12-23-shluchim-seance-S1-mcluhan-choice.png" alt="צילום מסך מGrok Bot: בקשה לבחור את מארשל מקלוהן כדמות הסיאנס, והתשובה עם שלבי העבודה" loading="lazy" decoding="async" draggable="false"></span><span class="image-viewer-hint">צביטה, לחיצה כפולה או גלגלת על התמונה להגדלה. גרירה להזזה.</span></span>
 <figcaption>בחירת מארשל מקלוהן כדמות הסיאנס</figcaption>
 </figure>
 
@@ -123,7 +125,8 @@ translationKey: "2026-12-23-shluchim-seance"
 במקום רק ביוגרפיה, מבקשים תמלילי שיחות תחת לחץ, שינויים בין תקופות חיים וניקוי ייחוסים שגויים.
 
 <figure>
-<img src="/images/posts/2026-12-23-shluchim-seance-S2-meta-prompt.png" alt="צילום מסך של המטא־פרומפט בן 490 המילים על מארשל מקלוהן, באנגלית, מחולק לסעיפים" loading="lazy" decoding="async">
+<button class="image-enlarge" type="button" popovertarget="sef330-shot-3" aria-label="הגדלת צילום המסך: צילום מסך של המטא־פרומפט בן 490 המילים על מארשל מקלוהן, באנגלית, מחולק לסעיפים"><img src="/images/posts/2026-12-23-shluchim-seance-S2-meta-prompt.png" alt="צילום מסך של המטא־פרומפט בן 490 המילים על מארשל מקלוהן, באנגלית, מחולק לסעיפים" loading="lazy" decoding="async"></button>
+<span id="sef330-shot-3" class="image-viewer" popover role="dialog" aria-label="הגדלת צילום המסך" tabindex="-1"><span class="image-viewer-tools"><button type="button" class="image-viewer-reset">איפוס</button><a href="/images/posts/2026-12-23-shluchim-seance-S2-meta-prompt.png">מקור</a><button type="button" popovertarget="sef330-shot-3" popovertargetaction="hide" aria-label="סגירת צילום המסך המוגדל" autofocus>סגירה</button></span><span class="image-viewer-scroll" tabindex="0" aria-label="הגדלת צילום המסך: פלוס ומינוס להגדלה, חצים להזזה ו־0 לאיפוס."><img src="/images/posts/2026-12-23-shluchim-seance-S2-meta-prompt.png" alt="צילום מסך של המטא־פרומפט בן 490 המילים על מארשל מקלוהן, באנגלית, מחולק לסעיפים" loading="lazy" decoding="async" draggable="false"></span><span class="image-viewer-hint">צביטה, לחיצה כפולה או גלגלת על התמונה להגדלה. גרירה להזזה.</span></span>
 <figcaption>המטא־פרומפט בן 490 המילים</figcaption>
 </figure>
 
@@ -132,7 +135,8 @@ translationKey: "2026-12-23-shluchim-seance"
 ומאחדים לקובץ ידע אחד: התמלילים והקול ממנוע אחד, העימותים וניקוי המיתוסים מהשני.
 
 <figure>
-<img src="/images/posts/2026-12-23-shluchim-seance-S3-grok-research-done.png" alt="צילום מסך של סיכום מחקר העומק הרב־שלבי של Grok Bot על מארשל מקלוהן, עם הנתונים על הדוח" loading="lazy" decoding="async">
+<button class="image-enlarge" type="button" popovertarget="sef330-shot-4" aria-label="הגדלת צילום המסך: צילום מסך של סיכום מחקר העומק הרב־שלבי של Grok Bot על מארשל מקלוהן, עם הנתונים על הדוח"><img src="/images/posts/2026-12-23-shluchim-seance-S3-grok-research-done.png" alt="צילום מסך של סיכום מחקר העומק הרב־שלבי של Grok Bot על מארשל מקלוהן, עם הנתונים על הדוח" loading="lazy" decoding="async"></button>
+<span id="sef330-shot-4" class="image-viewer" popover role="dialog" aria-label="הגדלת צילום המסך" tabindex="-1"><span class="image-viewer-tools"><button type="button" class="image-viewer-reset">איפוס</button><a href="/images/posts/2026-12-23-shluchim-seance-S3-grok-research-done.png">מקור</a><button type="button" popovertarget="sef330-shot-4" popovertargetaction="hide" aria-label="סגירת צילום המסך המוגדל" autofocus>סגירה</button></span><span class="image-viewer-scroll" tabindex="0" aria-label="הגדלת צילום המסך: פלוס ומינוס להגדלה, חצים להזזה ו־0 לאיפוס."><img src="/images/posts/2026-12-23-shluchim-seance-S3-grok-research-done.png" alt="צילום מסך של סיכום מחקר העומק הרב־שלבי של Grok Bot על מארשל מקלוהן, עם הנתונים על הדוח" loading="lazy" decoding="async" draggable="false"></span><span class="image-viewer-hint">צביטה, לחיצה כפולה או גלגלת על התמונה להגדלה. גרירה להזזה.</span></span>
 <figcaption>סיום מחקר העומק הרב־שלבי בGrok Bot</figcaption>
 </figure>
 
@@ -141,7 +145,8 @@ translationKey: "2026-12-23-shluchim-seance"
 לעולם לא לטעון שאתה האדם המת עצמו, ולעולם לא להמציא לו ציטוטים.
 
 <figure>
-<img src="/images/posts/2026-12-23-shluchim-seance-S5-step3-prism.png" alt="צילום מסך מGrok Bot: העברת חבילת הידע לבורא השְׁלוּחִים והקמת השָׁלוּחַ של מארשל מקלוהן" loading="lazy" decoding="async">
+<button class="image-enlarge" type="button" popovertarget="sef330-shot-6" aria-label="הגדלת צילום המסך: צילום מסך מGrok Bot: העברת חבילת הידע לבורא השְׁלוּחִים והקמת השָׁלוּחַ של מארשל מקלוהן"><img src="/images/posts/2026-12-23-shluchim-seance-S5-step3-prism.png" alt="צילום מסך מGrok Bot: העברת חבילת הידע לבורא השְׁלוּחִים והקמת השָׁלוּחַ של מארשל מקלוהן" loading="lazy" decoding="async"></button>
+<span id="sef330-shot-6" class="image-viewer" popover role="dialog" aria-label="הגדלת צילום המסך" tabindex="-1"><span class="image-viewer-tools"><button type="button" class="image-viewer-reset">איפוס</button><a href="/images/posts/2026-12-23-shluchim-seance-S5-step3-prism.png">מקור</a><button type="button" popovertarget="sef330-shot-6" popovertargetaction="hide" aria-label="סגירת צילום המסך המוגדל" autofocus>סגירה</button></span><span class="image-viewer-scroll" tabindex="0" aria-label="הגדלת צילום המסך: פלוס ומינוס להגדלה, חצים להזזה ו־0 לאיפוס."><img src="/images/posts/2026-12-23-shluchim-seance-S5-step3-prism.png" alt="צילום מסך מGrok Bot: העברת חבילת הידע לבורא השְׁלוּחִים והקמת השָׁלוּחַ של מארשל מקלוהן" loading="lazy" decoding="async" draggable="false"></span><span class="image-viewer-hint">צביטה, לחיצה כפולה או גלגלת על התמונה להגדלה. גרירה להזזה.</span></span>
 <figcaption>הקמת השָׁלוּחַ מארשל מקלוהן דרך בורא השְׁלוּחִים</figcaption>
 </figure>
 
@@ -159,7 +164,8 @@ translationKey: "2026-12-23-shluchim-seance"
 ובכל זאת, מתוך 85 כתובות URL ייחודיות ששני המנועים אספו יחד, היו ביניהם 0 כתובות משותפות.
 
 <figure>
-<img src="/images/posts/2026-12-23-shluchim-seance-S4-comparison-table.png" alt="צילום מסך של טבלת ההשוואה בין Grok Bot לCodex CLI: זמן ריצה, מילים, ציטוטים, כתובות ודומיינים" loading="lazy" decoding="async">
+<button class="image-enlarge" type="button" popovertarget="sef330-shot-5" aria-label="הגדלת צילום המסך: צילום מסך של טבלת ההשוואה בין Grok Bot לCodex CLI: זמן ריצה, מילים, ציטוטים, כתובות ודומיינים"><img src="/images/posts/2026-12-23-shluchim-seance-S4-comparison-table.png" alt="צילום מסך של טבלת ההשוואה בין Grok Bot לCodex CLI: זמן ריצה, מילים, ציטוטים, כתובות ודומיינים" loading="lazy" decoding="async"></button>
+<span id="sef330-shot-5" class="image-viewer" popover role="dialog" aria-label="הגדלת צילום המסך" tabindex="-1"><span class="image-viewer-tools"><button type="button" class="image-viewer-reset">איפוס</button><a href="/images/posts/2026-12-23-shluchim-seance-S4-comparison-table.png">מקור</a><button type="button" popovertarget="sef330-shot-5" popovertargetaction="hide" aria-label="סגירת צילום המסך המוגדל" autofocus>סגירה</button></span><span class="image-viewer-scroll" tabindex="0" aria-label="הגדלת צילום המסך: פלוס ומינוס להגדלה, חצים להזזה ו־0 לאיפוס."><img src="/images/posts/2026-12-23-shluchim-seance-S4-comparison-table.png" alt="צילום מסך של טבלת ההשוואה בין Grok Bot לCodex CLI: זמן ריצה, מילים, ציטוטים, כתובות ודומיינים" loading="lazy" decoding="async" draggable="false"></span><span class="image-viewer-hint">צביטה, לחיצה כפולה או גלגלת על התמונה להגדלה. גרירה להזזה.</span></span>
 <figcaption>טבלת ההשוואה בין Grok Bot לCodex CLI</figcaption>
 </figure>
 
