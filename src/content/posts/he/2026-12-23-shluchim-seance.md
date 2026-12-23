@@ -181,7 +181,7 @@ translationKey: "2026-12-23-shluchim-seance"
 בשני הדוחות נמצאו 0 קישורים מומצאים, 0 שגיאות 404, ו־6 מתוך 6 ציטוטים שאומתו מילה במילה.
 
 <figure class="sef330-mcluhan">
-<img src="/images/posts/2026-12-23-shluchim-seance-mcluhan-frank.png" alt="השָׁלוּחַ של מארשל מקלוהן: ראש ירוק בסגנון פרנקנשטיין עם ברגי מתכת בשתי הרקות, שיער לבן מסורק לאחור, חליפה כהה ועניבה" width="256" height="256" loading="lazy" decoding="async">
+<img src="/images/posts/2026-12-23-shluchim-seance-mcluhan-frank-512.png" alt="השָׁלוּחַ של מארשל מקלוהן: ראש ירוק בסגנון פרנקנשטיין עם ברגי מתכת בשתי הרקות, שיער לבן מסורק לאחור, חליפה כהה ועניבה" width="256" height="256" loading="lazy" decoding="async">
 <figcaption>השָׁלוּחַ החדש של מארשל מקלוהן בסגנון השְׁלוּחִים</figcaption>
 </figure>
 
@@ -230,7 +230,7 @@ translationKey: "2026-12-23-shluchim-seance"
 
 
 <style>
-/* SEF-330: the McLuhan shaliach APNG (256px source) is never shown wider than 256px; the seance GIF (960px) is never wider than its source. CSS only. */
+/* SEF-330: the McLuhan shaliach APNG (512px source) is never shown wider than 256px; the seance GIF (960px) is never wider than its source. CSS only. */
 .prose figure.sef330-mcluhan{margin-inline:0}
 .prose figure.sef330-mcluhan img{inline-size:min(256px,100%);max-inline-size:256px;block-size:auto;border-radius:0}
 .prose figure.sef330-mcluhan figcaption{text-align:start}
