@@ -162,7 +162,7 @@ translationKey: "2026-12-23-shluchim-seance"
 בשני הדוחות נמצאו 0 קישורים מומצאים, 0 שגיאות 404, ו־6 מתוך 6 ציטוטים שאומתו מילה במילה.
 
 <figure class="sef330-mcluhan">
-<img src="/images/posts/2026-12-23-shluchim-seance-mcluhan-avatar.png" alt="השָׁלוּחַ של מארשל מקלוהן: ראש אפור עם שיער לבן מסורק לאחור, בחליפה כהה ועניבה, בסגנון השְׁלוּחִים" width="256" height="256" loading="lazy" decoding="async">
+<img src="/images/posts/2026-12-23-shluchim-seance-mcluhan-frank.png" alt="השָׁלוּחַ של מארשל מקלוהן: ראש ירוק בסגנון פרנקנשטיין עם ברגי מתכת בשתי הרקות, שיער לבן מסורק לאחור, חליפה כהה ועניבה" width="256" height="256" loading="lazy" decoding="async">
 <figcaption>השָׁלוּחַ החדש של מארשל מקלוהן בסגנון השְׁלוּחִים</figcaption>
 </figure>
 
